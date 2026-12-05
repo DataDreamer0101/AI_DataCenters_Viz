@@ -1,0 +1,1213 @@
+data_center,year,snap_date,date,power_mw,h100e,capex_bn,Name,Country,owner_clean
+Colossus 2,2019,2019-12-31,,0.0,0.0,0.0,Colossus 2,United States,SpaceXAI
+xAI QTS Atlanta,2019,2019-12-31,,0.0,0.0,0.0,xAI QTS Atlanta,United States,SpaceXAI
+QTS Richmond 1,2019,2019-12-31,,0.0,0.0,0.0,QTS Richmond 1,United States,Unknown
+Start Campus Sines Data Campus,2019,2019-12-31,,0.0,0.0,0.0,Start Campus Sines Data Campus,Portugal,Nscale
+Bridge Data Centres MY06,2019,2019-12-31,,0.0,0.0,0.0,Bridge Data Centres MY06,Malaysia,ByteDance
+Alibaba Zhangbei,2019,2019-12-31,,0.0,0.0,0.0,Alibaba Zhangbei,China,Alibaba
+Meta Rosemount,2019,2019-12-31,,0.0,0.0,0.0,Meta Rosemount,United States,Meta
+CoreWeave Dalton 1 & 2,2019,2019-12-31,,0.0,0.0,0.0,CoreWeave Dalton 1 & 2,United States,CoreWeave
+Amazon Madison Mega Site,2019,2019-12-31,,0.0,0.0,0.0,Amazon Madison Mega Site,United States,Amazon
+Mistral Bruyères-le-Châtel,2019,2019-12-31,,0.0,0.0,0.0,Mistral Bruyères-le-Châtel,France,Mistral AI
+Google Bristow,2019,2019-12-31,,0.0,0.0,0.0,Google Bristow,United States,Google
+China Mobile Horinger,2019,2019-12-31,,0.0,0.0,0.0,China Mobile Horinger,China,China Mobile
+Vantage TX1,2019,2019-12-31,,0.0,0.0,0.0,Vantage TX1,United States,Unknown
+Microsoft Goodyear,2019,2019-12-31,,0.0,0.0,0.0,Microsoft Goodyear,United States,Microsoft
+Microsoft SAT14,2019,2019-12-31,,0.0,0.0,0.0,Microsoft SAT14,United States,Microsoft
+Meta Jeffersonville,2019,2019-12-31,,0.0,0.0,0.0,Meta Jeffersonville,United States,Meta
+Stream Phoenix,2019,2019-12-31,,0.0,0.0,0.0,Stream Phoenix,United States,Unknown
+Google Kansas City East,2019,2019-12-31,,0.0,0.0,0.0,Google Kansas City East,United States,Google
+OpenAI Stargate UAE,2019,2019-12-31,,0.0,0.0,0.0,OpenAI Stargate UAE,United Arab Emirates,G42
+Nscale Keflavik,2019,2019-12-31,,0.0,0.0,0.0,Nscale Keflavik,Iceland,Nscale
+Anthropic Abernathy,2019,2019-12-31,,0.0,0.0,0.0,Anthropic Abernathy,United States,AI XPV Platform
+CoreWeave Denton TX,2019,2019-12-31,,0.0,0.0,0.0,CoreWeave Denton TX,United States,CoreWeave
+Meta Hyperion,2019,2019-12-31,,0.0,0.0,0.0,Meta Hyperion,United States,Meta
+Google Fort Wayne,2019,2019-12-31,,0.0,0.0,0.0,Google Fort Wayne,United States,Google
+Meta Bowling Green,2019,2019-12-31,,0.0,0.0,0.0,Meta Bowling Green,United States,Meta
+Google Columbus,2019,2019-12-31,,0.0,0.0,0.0,Google Columbus,United States,Google
+Google Cedar Rapids,2019,2019-12-31,,0.0,0.0,0.0,Google Cedar Rapids,United States,Google
+Google New Albany,2019,2019-12-31,,0.0,0.0,0.0,Google New Albany,United States,Google
+Goodnight,2019,2019-12-31,,0.0,0.0,0.0,Goodnight,United States,Google
+EcoDataCenter 2,2019,2019-12-31,,0.0,0.0,0.0,EcoDataCenter 2,Sweden,Mistral AI
+Southgate Melbourne,2019,2019-12-31,,0.0,0.0,0.0,Southgate Melbourne,Australia,Firmus
+Anthropic Lake Mariner,2019,2019-12-31,,0.0,0.0,0.0,Anthropic Lake Mariner,United States,AI XPV Platform
+Google Mesa,2019,2019-12-31,,0.0,0.0,0.0,Google Mesa,United States,Google
+CoreWeave Muskogee OK,2019,2019-12-31,,0.0,0.0,0.0,CoreWeave Muskogee OK,United States,CoreWeave
+Google Red Oak,2019,2019-12-31,,0.0,0.0,0.0,Google Red Oak,United States,Google
+CoreWeave Lancaster Greenfield site,2019,2019-12-31,,0.0,0.0,0.0,CoreWeave Lancaster Greenfield site,United States,CoreWeave
+Colossus 1,2019,2019-12-31,,0.0,0.0,0.0,Colossus 1,United States,SpaceXAI
+Anthropic River Bend,2019,2019-12-31,,0.0,0.0,0.0,Anthropic River Bend,United States,AI XPV Platform
+Google Council Bluffs (East),2019,2019-12-31,,0.0,0.0,0.0,Google Council Bluffs (East),United States,Google
+Anthropic Barber Lake,2019,2019-12-31,,0.0,0.0,0.0,Anthropic Barber Lake,United States,Cipher Mining
+Crusoe Abilene Expansion,2019,2019-12-31,,0.0,0.0,0.0,Crusoe Abilene Expansion,United States,Microsoft
+Microsoft Fairwater Wisconsin,2019,2019-12-31,,0.0,0.0,0.0,Microsoft Fairwater Wisconsin,United States,Microsoft
+Meta Temple,2019,2019-12-31,,0.0,0.0,0.0,Meta Temple,United States,Meta
+AWS New Albany,2019,2019-12-31,,0.0,0.0,0.0,AWS New Albany,United States,Amazon
+CoreWeave Chester VA,2019,2019-12-31,,0.0,0.0,0.0,CoreWeave Chester VA,United States,CoreWeave
+Coreweave Helios,2019,2019-12-31,,0.0,0.0,0.0,Coreweave Helios,United States,CoreWeave
+Meta Sarpy,2019,2019-12-31,,0.0,0.0,0.0,Meta Sarpy,United States,Meta
+Microsoft Project Osmium,2019,2019-12-31,2018-12-18,0.0,0.0,0.0,Microsoft Project Osmium,United States,Microsoft
+CoreWeave Ellendale ND,2019,2019-12-31,,0.0,0.0,0.0,CoreWeave Ellendale ND,United States,CoreWeave
+YTL Johor,2019,2019-12-31,,0.0,0.0,0.0,YTL Johor,Malaysia,Unknown
+Meta Gallatin,2019,2019-12-31,,0.0,0.0,0.0,Meta Gallatin,United States,Meta
+Google Papillion,2019,2019-12-31,,0.0,0.0,0.0,Google Papillion,United States,Google
+Meta Eagle Mountain,2019,2019-12-31,,0.0,0.0,0.0,Meta Eagle Mountain,United States,Meta
+Google Arcola,2019,2019-12-31,,0.0,0.0,0.0,Google Arcola,United States,Google
+Meta Aiken,2019,2019-12-31,,0.0,0.0,0.0,Meta Aiken,United States,Meta
+VNET Bayin Ulanqab,2019,2019-12-31,,0.0,0.0,0.0,VNET Bayin Ulanqab,China,ByteDance
+Google Midlothian,2019,2019-12-31,,0.0,0.0,0.0,Google Midlothian,United States,Google
+Google Waltham Cross,2019,2019-12-31,,0.0,0.0,0.0,Google Waltham Cross,United Kingdom,Google
+Google Storey County,2019,2019-12-31,2019-03-18,0.0,0.0,0.0,Google Storey County,United States,Google
+Meta-QTS Hillsboro 2,2019,2019-12-31,,0.0,0.0,0.0,Meta-QTS Hillsboro 2,United States,Meta
+Meta Los Lunas,2019,2019-12-31,,0.0,0.0,0.0,Meta Los Lunas,United States,Meta
+Meta Huntsville,2019,2019-12-31,,0.0,0.0,0.0,Meta Huntsville,United States,Meta
+Oracle Batam,2019,2019-12-31,,0.0,0.0,0.0,Oracle Batam,Indonesia,Oracle
+Amazon Ridgeland,2019,2019-12-31,,0.0,0.0,0.0,Amazon Ridgeland,United States,Amazon
+AWS Berwick,2019,2019-12-31,,0.0,0.0,0.0,AWS Berwick,United States,Amazon
+Nebius Mantsala,2019,2019-12-31,,0.0,0.0,0.0,Nebius Mantsala,Finland,Nebius
+Google Omaha,2019,2019-12-31,,0.0,0.0,0.0,Google Omaha,United States,Google
+CoreWeave Norway,2019,2019-12-31,,0.0,0.0,0.0,CoreWeave Norway,Norway,CoreWeave
+Huawei Wuhu,2019,2019-12-31,,0.0,0.0,0.0,Huawei Wuhu,China,Huawei
+Google Lincoln,2019,2019-12-31,,0.0,0.0,0.0,Google Lincoln,United States,Google
+Microsoft-Nebius New Jersey,2019,2019-12-31,,0.0,0.0,0.0,Microsoft-Nebius New Jersey,United States,Nebius
+QTS Richmond 2,2019,2019-12-31,,0.0,0.0,0.0,QTS Richmond 2,United States,Unknown
+STACK Infrastructure NVA02,2019,2019-12-31,2019-10-19,0.0,0.0,0.0,STACK Infrastructure NVA02,United States,Unknown
+Envision Galaxy Ulanqab,2019,2019-12-31,,0.0,0.0,0.0,Envision Galaxy Ulanqab,China,Unknown
+Google The Dalles,2019,2019-12-31,,0.0,0.0,0.0,Google The Dalles,United States,Google
+QTS Richmond 3,2019,2019-12-31,,0.0,0.0,0.0,QTS Richmond 3,United States,Unknown
+China Unicom Hohhot,2019,2019-12-31,,0.0,0.0,0.0,China Unicom Hohhot,China,China Unicom
+Meta Montgomery,2019,2019-12-31,,0.0,0.0,0.0,Meta Montgomery,United States,Meta
+Core42 Lake Mariner,2019,2019-12-31,,0.0,0.0,0.0,Core42 Lake Mariner,United States,Core42
+Meta Kuna,2019,2019-12-31,,0.0,0.0,0.0,Meta Kuna,United States,Meta
+CoreWeave Marble NC,2019,2019-12-31,,0.0,0.0,0.0,CoreWeave Marble NC,United States,CoreWeave
+Huawei Horinger,2019,2019-12-31,,0.0,0.0,0.0,Huawei Horinger,China,Huawei
+Meta Cheyenne,2019,2019-12-31,,0.0,0.0,0.0,Meta Cheyenne,United States,Meta
+Microsoft SAT40,2019,2019-12-31,2018-12-28,0.0,0.0,0.0,Microsoft SAT40,United States,Microsoft
+Microsoft Narvik Norway,2019,2019-12-31,,0.0,0.0,0.0,Microsoft Narvik Norway,Norway,Nscale
+Google Lancaster,2019,2019-12-31,,0.0,0.0,0.0,Google Lancaster,United States,Google
+OpenAI Stargate Abilene,2019,2019-12-31,,0.0,0.0,0.0,OpenAI Stargate Abilene,United States,Oracle
+OpenAI Stargate Shackelford,2019,2019-12-31,,0.0,0.0,0.0,OpenAI Stargate Shackelford,United States,Oracle
+OpenAI Stargate New Mexico,2019,2019-12-31,,0.0,0.0,0.0,OpenAI Stargate New Mexico,United States,Oracle
+DayOne Nusajaya,2019,2019-12-31,,0.0,0.0,0.0,DayOne Nusajaya,Malaysia,Unknown
+QTS Cedar Rapids,2019,2019-12-31,,0.0,0.0,0.0,QTS Cedar Rapids,United States,Meta
+OpenAI Stargate Michigan,2019,2019-12-31,,0.0,0.0,0.0,OpenAI Stargate Michigan,United States,Oracle
+Anthropic-Amazon New Carlisle,2019,2019-12-31,,0.0,0.0,0.0,Anthropic-Amazon New Carlisle,United States,Amazon
+DayOne Kempas,2019,2019-12-31,,0.0,0.0,0.0,DayOne Kempas,Malaysia,Unknown
+Google Pryor (North),2019,2019-12-31,2019-08-01,0.0,0.0,0.0,Google Pryor (North),United States,Google
+Meta Prometheus,2019,2019-12-31,,0.0,0.0,0.0,Meta Prometheus,United States,Meta
+Microsoft Fairwater Atlanta,2019,2019-12-31,,0.0,0.0,0.0,Microsoft Fairwater Atlanta,United States,Microsoft
+OpenAI Stargate Wisconsin,2019,2019-12-31,,0.0,0.0,0.0,OpenAI Stargate Wisconsin,United States,Oracle
+QTS Eagle Mountain,2019,2019-12-31,,0.0,0.0,0.0,QTS Eagle Mountain,United States,Meta
+OpenAI Stargate Lordstown,2019,2019-12-31,,0.0,0.0,0.0,OpenAI Stargate Lordstown,United States,Softbank
+OpenAI Stargate Milam,2019,2019-12-31,,0.0,0.0,0.0,OpenAI Stargate Milam,United States,Softbank
+Google Council Bluffs (East),2020,2020-12-31,,0.0,0.0,0.0,Google Council Bluffs (East),United States,Google
+Microsoft-Nebius New Jersey,2020,2020-12-31,,0.0,0.0,0.0,Microsoft-Nebius New Jersey,United States,Nebius
+Anthropic Barber Lake,2020,2020-12-31,,0.0,0.0,0.0,Anthropic Barber Lake,United States,Cipher Mining
+QTS Richmond 2,2020,2020-12-31,,0.0,0.0,0.0,QTS Richmond 2,United States,Unknown
+Anthropic Abernathy,2020,2020-12-31,,0.0,0.0,0.0,Anthropic Abernathy,United States,AI XPV Platform
+Google Lincoln,2020,2020-12-31,,0.0,0.0,0.0,Google Lincoln,United States,Google
+CoreWeave Denton TX,2020,2020-12-31,,0.0,0.0,0.0,CoreWeave Denton TX,United States,CoreWeave
+STACK Infrastructure NVA02,2020,2020-12-31,2019-10-19,0.0,0.0,0.0,STACK Infrastructure NVA02,United States,Unknown
+OpenAI Stargate Wisconsin,2020,2020-12-31,,0.0,0.0,0.0,OpenAI Stargate Wisconsin,United States,Oracle
+CoreWeave Lancaster Greenfield site,2020,2020-12-31,,0.0,0.0,0.0,CoreWeave Lancaster Greenfield site,United States,CoreWeave
+Microsoft SAT40,2020,2020-12-31,2018-12-28,0.0,0.0,0.0,Microsoft SAT40,United States,Microsoft
+Anthropic River Bend,2020,2020-12-31,,0.0,0.0,0.0,Anthropic River Bend,United States,AI XPV Platform
+QTS Richmond 3,2020,2020-12-31,,0.0,0.0,0.0,QTS Richmond 3,United States,Unknown
+China Unicom Hohhot,2020,2020-12-31,,0.0,0.0,0.0,China Unicom Hohhot,China,China Unicom
+Meta Montgomery,2020,2020-12-31,,0.0,0.0,0.0,Meta Montgomery,United States,Meta
+Core42 Lake Mariner,2020,2020-12-31,,0.0,0.0,0.0,Core42 Lake Mariner,United States,Core42
+Amazon Madison Mega Site,2020,2020-12-31,,0.0,0.0,0.0,Amazon Madison Mega Site,United States,Amazon
+CoreWeave Marble NC,2020,2020-12-31,,0.0,0.0,0.0,CoreWeave Marble NC,United States,CoreWeave
+Anthropic-Amazon New Carlisle,2020,2020-12-31,,0.0,0.0,0.0,Anthropic-Amazon New Carlisle,United States,Amazon
+Meta Kuna,2020,2020-12-31,,0.0,0.0,0.0,Meta Kuna,United States,Meta
+Google Red Oak,2020,2020-12-31,,0.0,0.0,0.0,Google Red Oak,United States,Google
+OpenAI Stargate Michigan,2020,2020-12-31,,0.0,0.0,0.0,OpenAI Stargate Michigan,United States,Oracle
+CoreWeave Muskogee OK,2020,2020-12-31,,0.0,0.0,0.0,CoreWeave Muskogee OK,United States,CoreWeave
+Google The Dalles,2020,2020-12-31,,0.0,0.0,0.0,Google The Dalles,United States,Google
+Colossus 1,2020,2020-12-31,,0.0,0.0,0.0,Colossus 1,United States,SpaceXAI
+CoreWeave Norway,2020,2020-12-31,,0.0,0.0,0.0,CoreWeave Norway,Norway,CoreWeave
+Meta Prometheus,2020,2020-12-31,,0.0,0.0,0.0,Meta Prometheus,United States,Meta
+Mistral Bruyères-le-Châtel,2020,2020-12-31,,0.0,0.0,0.0,Mistral Bruyères-le-Châtel,France,Mistral AI
+CoreWeave Dalton 1 & 2,2020,2020-12-31,,0.0,0.0,0.0,CoreWeave Dalton 1 & 2,United States,CoreWeave
+China Mobile Horinger,2020,2020-12-31,,0.0,0.0,0.0,China Mobile Horinger,China,China Mobile
+Google Bristow,2020,2020-12-31,,0.0,0.0,0.0,Google Bristow,United States,Google
+Meta Rosemount,2020,2020-12-31,,0.0,0.0,0.0,Meta Rosemount,United States,Meta
+Vantage TX1,2020,2020-12-31,,0.0,0.0,0.0,Vantage TX1,United States,Unknown
+Microsoft Fairwater Atlanta,2020,2020-12-31,,0.0,0.0,0.0,Microsoft Fairwater Atlanta,United States,Microsoft
+Microsoft Goodyear,2020,2020-12-31,,0.0,0.0,0.0,Microsoft Goodyear,United States,Microsoft
+Alibaba Zhangbei,2020,2020-12-31,,0.0,0.0,0.0,Alibaba Zhangbei,China,Alibaba
+Microsoft SAT14,2020,2020-12-31,,0.0,0.0,0.0,Microsoft SAT14,United States,Microsoft
+Meta Jeffersonville,2020,2020-12-31,,0.0,0.0,0.0,Meta Jeffersonville,United States,Meta
+Bridge Data Centres MY06,2020,2020-12-31,,0.0,0.0,0.0,Bridge Data Centres MY06,Malaysia,ByteDance
+Stream Phoenix,2020,2020-12-31,,0.0,0.0,0.0,Stream Phoenix,United States,Unknown
+Google Kansas City East,2020,2020-12-31,,0.0,0.0,0.0,Google Kansas City East,United States,Google
+Huawei Wuhu,2020,2020-12-31,,0.0,0.0,0.0,Huawei Wuhu,China,Huawei
+Start Campus Sines Data Campus,2020,2020-12-31,,0.0,0.0,0.0,Start Campus Sines Data Campus,Portugal,Nscale
+DayOne Kempas,2020,2020-12-31,,0.0,0.0,0.0,DayOne Kempas,Malaysia,Unknown
+OpenAI Stargate Shackelford,2020,2020-12-31,,0.0,0.0,0.0,OpenAI Stargate Shackelford,United States,Oracle
+Meta Temple,2020,2020-12-31,,0.0,0.0,0.0,Meta Temple,United States,Meta
+QTS Richmond 1,2020,2020-12-31,,0.0,0.0,0.0,QTS Richmond 1,United States,Unknown
+OpenAI Stargate Milam,2020,2020-12-31,,0.0,0.0,0.0,OpenAI Stargate Milam,United States,Softbank
+xAI QTS Atlanta,2020,2020-12-31,,0.0,0.0,0.0,xAI QTS Atlanta,United States,SpaceXAI
+Envision Galaxy Ulanqab,2020,2020-12-31,,0.0,0.0,0.0,Envision Galaxy Ulanqab,China,Unknown
+AWS New Albany,2020,2020-12-31,,0.0,0.0,0.0,AWS New Albany,United States,Amazon
+Nebius Mantsala,2020,2020-12-31,,0.0,0.0,0.0,Nebius Mantsala,Finland,Nebius
+OpenAI Stargate UAE,2020,2020-12-31,,0.0,0.0,0.0,OpenAI Stargate UAE,United Arab Emirates,G42
+Google Pryor (North),2020,2020-12-31,2019-08-01,0.0,0.0,0.0,Google Pryor (North),United States,Google
+Nscale Keflavik,2020,2020-12-31,,0.0,0.0,0.0,Nscale Keflavik,Iceland,Nscale
+Huawei Horinger,2020,2020-12-31,,0.0,0.0,0.0,Huawei Horinger,China,Huawei
+Google Omaha,2020,2020-12-31,,0.0,0.0,0.0,Google Omaha,United States,Google
+Southgate Melbourne,2020,2020-12-31,,0.0,0.0,0.0,Southgate Melbourne,Australia,Firmus
+Meta Cheyenne,2020,2020-12-31,,0.0,0.0,0.0,Meta Cheyenne,United States,Meta
+OpenAI Stargate New Mexico,2020,2020-12-31,,0.0,0.0,0.0,OpenAI Stargate New Mexico,United States,Oracle
+Meta Sarpy,2020,2020-12-31,,0.0,0.0,0.0,Meta Sarpy,United States,Meta
+Google Storey County,2020,2020-12-31,2019-03-18,0.0,0.0,0.0,Google Storey County,United States,Google
+Google Arcola,2020,2020-12-31,,0.0,0.0,0.0,Google Arcola,United States,Google
+Google Waltham Cross,2020,2020-12-31,,0.0,0.0,0.0,Google Waltham Cross,United Kingdom,Google
+Microsoft Project Osmium,2020,2020-12-31,2018-12-18,0.0,0.0,0.0,Microsoft Project Osmium,United States,Microsoft
+Google New Albany,2020,2020-12-31,,0.0,0.0,0.0,Google New Albany,United States,Google
+Goodnight,2020,2020-12-31,,0.0,0.0,0.0,Goodnight,United States,Google
+Meta Hyperion,2020,2020-12-31,,0.0,0.0,0.0,Meta Hyperion,United States,Meta
+CoreWeave Ellendale ND,2020,2020-12-31,,0.0,0.0,0.0,CoreWeave Ellendale ND,United States,CoreWeave
+OpenAI Stargate Abilene,2020,2020-12-31,,0.0,0.0,0.0,OpenAI Stargate Abilene,United States,Oracle
+Meta Gallatin,2020,2020-12-31,,0.0,0.0,0.0,Meta Gallatin,United States,Meta
+Google Cedar Rapids,2020,2020-12-31,,0.0,0.0,0.0,Google Cedar Rapids,United States,Google
+Google Midlothian,2020,2020-12-31,,0.0,0.0,0.0,Google Midlothian,United States,Google
+YTL Johor,2020,2020-12-31,,0.0,0.0,0.0,YTL Johor,Malaysia,Unknown
+VNET Bayin Ulanqab,2020,2020-12-31,,0.0,0.0,0.0,VNET Bayin Ulanqab,China,ByteDance
+OpenAI Stargate Lordstown,2020,2020-12-31,,0.0,0.0,0.0,OpenAI Stargate Lordstown,United States,Softbank
+Google Columbus,2020,2020-12-31,,0.0,0.0,0.0,Google Columbus,United States,Google
+Google Fort Wayne,2020,2020-12-31,,0.0,0.0,0.0,Google Fort Wayne,United States,Google
+Google Papillion,2020,2020-12-31,2020-03-04,0.0,0.0,0.0,Google Papillion,United States,Google
+QTS Eagle Mountain,2020,2020-12-31,,0.0,0.0,0.0,QTS Eagle Mountain,United States,Meta
+Meta Eagle Mountain,2020,2020-12-31,,0.0,0.0,0.0,Meta Eagle Mountain,United States,Meta
+Meta Aiken,2020,2020-12-31,,0.0,0.0,0.0,Meta Aiken,United States,Meta
+Coreweave Helios,2020,2020-12-31,,0.0,0.0,0.0,Coreweave Helios,United States,CoreWeave
+CoreWeave Chester VA,2020,2020-12-31,,0.0,0.0,0.0,CoreWeave Chester VA,United States,CoreWeave
+Meta Bowling Green,2020,2020-12-31,,0.0,0.0,0.0,Meta Bowling Green,United States,Meta
+EcoDataCenter 2,2020,2020-12-31,,0.0,0.0,0.0,EcoDataCenter 2,Sweden,Mistral AI
+Colossus 2,2020,2020-12-31,,0.0,0.0,0.0,Colossus 2,United States,SpaceXAI
+Microsoft Fairwater Wisconsin,2020,2020-12-31,,0.0,0.0,0.0,Microsoft Fairwater Wisconsin,United States,Microsoft
+Google Lancaster,2020,2020-12-31,,0.0,0.0,0.0,Google Lancaster,United States,Google
+Meta Huntsville,2020,2020-12-31,,0.0,0.0,0.0,Meta Huntsville,United States,Meta
+Amazon Ridgeland,2020,2020-12-31,,0.0,0.0,0.0,Amazon Ridgeland,United States,Amazon
+QTS Cedar Rapids,2020,2020-12-31,,0.0,0.0,0.0,QTS Cedar Rapids,United States,Meta
+Anthropic Lake Mariner,2020,2020-12-31,,0.0,0.0,0.0,Anthropic Lake Mariner,United States,AI XPV Platform
+Oracle Batam,2020,2020-12-31,,0.0,0.0,0.0,Oracle Batam,Indonesia,Oracle
+Crusoe Abilene Expansion,2020,2020-12-31,,0.0,0.0,0.0,Crusoe Abilene Expansion,United States,Microsoft
+Meta Los Lunas,2020,2020-12-31,,0.0,0.0,0.0,Meta Los Lunas,United States,Meta
+Microsoft Narvik Norway,2020,2020-12-31,,0.0,0.0,0.0,Microsoft Narvik Norway,Norway,Nscale
+Google Mesa,2020,2020-12-31,,0.0,0.0,0.0,Google Mesa,United States,Google
+AWS Berwick,2020,2020-12-31,,0.0,0.0,0.0,AWS Berwick,United States,Amazon
+Meta-QTS Hillsboro 2,2020,2020-12-31,,0.0,0.0,0.0,Meta-QTS Hillsboro 2,United States,Meta
+DayOne Nusajaya,2020,2020-12-31,,0.0,0.0,0.0,DayOne Nusajaya,Malaysia,Unknown
+Amazon Madison Mega Site,2021,2021-12-31,,0.0,0.0,0.0,Amazon Madison Mega Site,United States,Amazon
+VNET Bayin Ulanqab,2021,2021-12-31,,0.0,0.0,0.0,VNET Bayin Ulanqab,China,ByteDance
+Meta Aiken,2021,2021-12-31,,0.0,0.0,0.0,Meta Aiken,United States,Meta
+Southgate Melbourne,2021,2021-12-31,,0.0,0.0,0.0,Southgate Melbourne,Australia,Firmus
+QTS Eagle Mountain,2021,2021-12-31,,0.0,0.0,0.0,QTS Eagle Mountain,United States,Meta
+Meta Temple,2021,2021-12-31,,0.0,0.0,0.0,Meta Temple,United States,Meta
+Meta Los Lunas,2021,2021-12-31,,0.0,0.0,0.0,Meta Los Lunas,United States,Meta
+Google Kansas City East,2021,2021-12-31,,0.0,0.0,0.0,Google Kansas City East,United States,Google
+Google Lancaster,2021,2021-12-31,2021-10-01,0.0,0.0,0.0,Google Lancaster,United States,Google
+Google Midlothian,2021,2021-12-31,,0.0,0.0,0.0,Google Midlothian,United States,Google
+Microsoft Fairwater Atlanta,2021,2021-12-31,,0.0,0.0,0.0,Microsoft Fairwater Atlanta,United States,Microsoft
+Stream Phoenix,2021,2021-12-31,,0.0,0.0,0.0,Stream Phoenix,United States,Unknown
+Vantage TX1,2021,2021-12-31,,0.0,0.0,0.0,Vantage TX1,United States,Unknown
+Google Waltham Cross,2021,2021-12-31,,0.0,0.0,0.0,Google Waltham Cross,United Kingdom,Google
+Meta Jeffersonville,2021,2021-12-31,,0.0,0.0,0.0,Meta Jeffersonville,United States,Meta
+OpenAI Stargate New Mexico,2021,2021-12-31,,0.0,0.0,0.0,OpenAI Stargate New Mexico,United States,Oracle
+Colossus 2,2021,2021-12-31,,0.0,0.0,0.0,Colossus 2,United States,SpaceXAI
+Meta-QTS Hillsboro 2,2021,2021-12-31,2021-04-01,0.0,0.0,0.0,Meta-QTS Hillsboro 2,United States,Meta
+Microsoft SAT14,2021,2021-12-31,,0.0,0.0,0.0,Microsoft SAT14,United States,Microsoft
+Microsoft Goodyear,2021,2021-12-31,2021-06-21,0.0,0.0,0.0,Microsoft Goodyear,United States,Microsoft
+Google Storey County,2021,2021-12-31,2019-03-18,0.0,0.0,0.0,Google Storey County,United States,Google
+China Mobile Horinger,2021,2021-12-31,,0.0,0.0,0.0,China Mobile Horinger,China,China Mobile
+AWS Berwick,2021,2021-12-31,2021-07-01,0.0,0.0,0.0,AWS Berwick,United States,Amazon
+Meta Prometheus,2021,2021-12-31,,0.0,0.0,0.0,Meta Prometheus,United States,Meta
+Google Arcola,2021,2021-12-31,,0.0,0.0,0.0,Google Arcola,United States,Google
+Google The Dalles,2021,2021-12-31,,0.0,0.0,0.0,Google The Dalles,United States,Google
+Microsoft SAT40,2021,2021-12-31,2018-12-28,0.0,0.0,0.0,Microsoft SAT40,United States,Microsoft
+OpenAI Stargate Wisconsin,2021,2021-12-31,,0.0,0.0,0.0,OpenAI Stargate Wisconsin,United States,Oracle
+QTS Richmond 3,2021,2021-12-31,,0.0,0.0,0.0,QTS Richmond 3,United States,Unknown
+China Unicom Hohhot,2021,2021-12-31,,0.0,0.0,0.0,China Unicom Hohhot,China,China Unicom
+CoreWeave Chester VA,2021,2021-12-31,,0.0,0.0,0.0,CoreWeave Chester VA,United States,CoreWeave
+Meta Huntsville,2021,2021-12-31,2021-12-13,0.0,0.0,0.0,Meta Huntsville,United States,Meta
+Coreweave Helios,2021,2021-12-31,,0.0,0.0,0.0,Coreweave Helios,United States,CoreWeave
+Core42 Lake Mariner,2021,2021-12-31,,0.0,0.0,0.0,Core42 Lake Mariner,United States,Core42
+QTS Cedar Rapids,2021,2021-12-31,,0.0,0.0,0.0,QTS Cedar Rapids,United States,Meta
+Anthropic-Amazon New Carlisle,2021,2021-12-31,,0.0,0.0,0.0,Anthropic-Amazon New Carlisle,United States,Amazon
+CoreWeave Marble NC,2021,2021-12-31,,0.0,0.0,0.0,CoreWeave Marble NC,United States,CoreWeave
+Oracle Batam,2021,2021-12-31,,0.0,0.0,0.0,Oracle Batam,Indonesia,Oracle
+Amazon Ridgeland,2021,2021-12-31,,0.0,0.0,0.0,Amazon Ridgeland,United States,Amazon
+Meta Kuna,2021,2021-12-31,,0.0,0.0,0.0,Meta Kuna,United States,Meta
+Huawei Horinger,2021,2021-12-31,,0.0,0.0,0.0,Huawei Horinger,China,Huawei
+Meta Montgomery,2021,2021-12-31,,0.0,0.0,0.0,Meta Montgomery,United States,Meta
+Envision Galaxy Ulanqab,2021,2021-12-31,,0.0,0.0,0.0,Envision Galaxy Ulanqab,China,Unknown
+Meta Sarpy,2021,2021-12-31,,0.0,0.0,0.0,Meta Sarpy,United States,Meta
+OpenAI Stargate Abilene,2021,2021-12-31,,0.0,0.0,0.0,OpenAI Stargate Abilene,United States,Oracle
+OpenAI Stargate Shackelford,2021,2021-12-31,,0.0,0.0,0.0,OpenAI Stargate Shackelford,United States,Oracle
+Nebius Mantsala,2021,2021-12-31,,0.0,0.0,0.0,Nebius Mantsala,Finland,Nebius
+Meta Eagle Mountain,2021,2021-12-31,,0.0,0.0,0.0,Meta Eagle Mountain,United States,Meta
+AWS New Albany,2021,2021-12-31,,0.0,0.0,0.0,AWS New Albany,United States,Amazon
+CoreWeave Norway,2021,2021-12-31,,0.0,0.0,0.0,CoreWeave Norway,Norway,CoreWeave
+Google Papillion,2021,2021-12-31,2020-03-04,0.0,0.0,0.0,Google Papillion,United States,Google
+Meta Cheyenne,2021,2021-12-31,,0.0,0.0,0.0,Meta Cheyenne,United States,Meta
+CoreWeave Ellendale ND,2021,2021-12-31,,0.0,0.0,0.0,CoreWeave Ellendale ND,United States,CoreWeave
+YTL Johor,2021,2021-12-31,,0.0,0.0,0.0,YTL Johor,Malaysia,Unknown
+Huawei Wuhu,2021,2021-12-31,,0.0,0.0,0.0,Huawei Wuhu,China,Huawei
+Meta Gallatin,2021,2021-12-31,,0.0,0.0,0.0,Meta Gallatin,United States,Meta
+Google Lincoln,2021,2021-12-31,,0.0,0.0,0.0,Google Lincoln,United States,Google
+Microsoft-Nebius New Jersey,2021,2021-12-31,,0.0,0.0,0.0,Microsoft-Nebius New Jersey,United States,Nebius
+Microsoft Project Osmium,2021,2021-12-31,2021-01-01,57.0,7882.769075290551,1.818336,Microsoft Project Osmium,United States,Microsoft
+QTS Richmond 2,2021,2021-12-31,,0.0,0.0,0.0,QTS Richmond 2,United States,Unknown
+STACK Infrastructure NVA02,2021,2021-12-31,2019-10-19,0.0,0.0,0.0,STACK Infrastructure NVA02,United States,Unknown
+Google Omaha,2021,2021-12-31,2021-11-25,0.0,0.0,0.0,Google Omaha,United States,Google
+DayOne Kempas,2021,2021-12-31,,0.0,0.0,0.0,DayOne Kempas,Malaysia,Unknown
+Google Bristow,2021,2021-12-31,2021-07-01,0.0,0.0,0.0,Google Bristow,United States,Google
+Google Pryor (North),2021,2021-12-31,2019-08-01,0.0,0.0,0.0,Google Pryor (North),United States,Google
+Google Cedar Rapids,2021,2021-12-31,,0.0,0.0,0.0,Google Cedar Rapids,United States,Google
+Crusoe Abilene Expansion,2021,2021-12-31,,0.0,0.0,0.0,Crusoe Abilene Expansion,United States,Microsoft
+Alibaba Zhangbei,2021,2021-12-31,,0.0,0.0,0.0,Alibaba Zhangbei,China,Alibaba
+Google Columbus,2021,2021-12-31,2021-10-01,0.0,0.0,0.0,Google Columbus,United States,Google
+Mistral Bruyères-le-Châtel,2021,2021-12-31,,0.0,0.0,0.0,Mistral Bruyères-le-Châtel,France,Mistral AI
+OpenAI Stargate Michigan,2021,2021-12-31,,0.0,0.0,0.0,OpenAI Stargate Michigan,United States,Oracle
+CoreWeave Lancaster Greenfield site,2021,2021-12-31,,0.0,0.0,0.0,CoreWeave Lancaster Greenfield site,United States,CoreWeave
+Bridge Data Centres MY06,2021,2021-12-31,2021-10-01,0.0,0.0,0.0,Bridge Data Centres MY06,Malaysia,ByteDance
+OpenAI Stargate UAE,2021,2021-12-31,,0.0,0.0,0.0,OpenAI Stargate UAE,United Arab Emirates,G42
+Nscale Keflavik,2021,2021-12-31,,0.0,0.0,0.0,Nscale Keflavik,Iceland,Nscale
+Goodnight,2021,2021-12-31,,0.0,0.0,0.0,Goodnight,United States,Google
+Google Red Oak,2021,2021-12-31,,0.0,0.0,0.0,Google Red Oak,United States,Google
+CoreWeave Muskogee OK,2021,2021-12-31,,0.0,0.0,0.0,CoreWeave Muskogee OK,United States,CoreWeave
+EcoDataCenter 2,2021,2021-12-31,,0.0,0.0,0.0,EcoDataCenter 2,Sweden,Mistral AI
+OpenAI Stargate Milam,2021,2021-12-31,,0.0,0.0,0.0,OpenAI Stargate Milam,United States,Softbank
+Start Campus Sines Data Campus,2021,2021-12-31,,0.0,0.0,0.0,Start Campus Sines Data Campus,Portugal,Nscale
+DayOne Nusajaya,2021,2021-12-31,,0.0,0.0,0.0,DayOne Nusajaya,Malaysia,Unknown
+Anthropic Lake Mariner,2021,2021-12-31,,0.0,0.0,0.0,Anthropic Lake Mariner,United States,AI XPV Platform
+xAI QTS Atlanta,2021,2021-12-31,,0.0,0.0,0.0,xAI QTS Atlanta,United States,SpaceXAI
+Google Mesa,2021,2021-12-31,,0.0,0.0,0.0,Google Mesa,United States,Google
+Google New Albany,2021,2021-12-31,2021-03-01,0.0,0.0,0.0,Google New Albany,United States,Google
+OpenAI Stargate Lordstown,2021,2021-12-31,,0.0,0.0,0.0,OpenAI Stargate Lordstown,United States,Softbank
+QTS Richmond 1,2021,2021-12-31,,0.0,0.0,0.0,QTS Richmond 1,United States,Unknown
+Microsoft Fairwater Wisconsin,2021,2021-12-31,,0.0,0.0,0.0,Microsoft Fairwater Wisconsin,United States,Microsoft
+Meta Bowling Green,2021,2021-12-31,,0.0,0.0,0.0,Meta Bowling Green,United States,Meta
+Colossus 1,2021,2021-12-31,,0.0,0.0,0.0,Colossus 1,United States,SpaceXAI
+Google Fort Wayne,2021,2021-12-31,,0.0,0.0,0.0,Google Fort Wayne,United States,Google
+Meta Rosemount,2021,2021-12-31,,0.0,0.0,0.0,Meta Rosemount,United States,Meta
+CoreWeave Denton TX,2021,2021-12-31,,0.0,0.0,0.0,CoreWeave Denton TX,United States,CoreWeave
+Google Council Bluffs (East),2021,2021-12-31,,0.0,0.0,0.0,Google Council Bluffs (East),United States,Google
+Microsoft Narvik Norway,2021,2021-12-31,,0.0,0.0,0.0,Microsoft Narvik Norway,Norway,Nscale
+Anthropic Abernathy,2021,2021-12-31,,0.0,0.0,0.0,Anthropic Abernathy,United States,AI XPV Platform
+CoreWeave Dalton 1 & 2,2021,2021-12-31,,0.0,0.0,0.0,CoreWeave Dalton 1 & 2,United States,CoreWeave
+Meta Hyperion,2021,2021-12-31,,0.0,0.0,0.0,Meta Hyperion,United States,Meta
+Anthropic River Bend,2021,2021-12-31,,0.0,0.0,0.0,Anthropic River Bend,United States,AI XPV Platform
+Anthropic Barber Lake,2021,2021-12-31,,0.0,0.0,0.0,Anthropic Barber Lake,United States,Cipher Mining
+OpenAI Stargate Michigan,2022,2022-12-31,,0.0,0.0,0.0,OpenAI Stargate Michigan,United States,Oracle
+AWS Berwick,2022,2022-12-31,2021-07-01,0.0,0.0,0.0,AWS Berwick,United States,Amazon
+Meta Cheyenne,2022,2022-12-31,,0.0,0.0,0.0,Meta Cheyenne,United States,Meta
+Google Mesa,2022,2022-12-31,,0.0,0.0,0.0,Google Mesa,United States,Google
+Google Council Bluffs (East),2022,2022-12-31,2022-09-06,0.0,0.0,0.0,Google Council Bluffs (East),United States,Google
+STACK Infrastructure NVA02,2022,2022-12-31,2019-10-19,0.0,0.0,0.0,STACK Infrastructure NVA02,United States,Unknown
+CoreWeave Muskogee OK,2022,2022-12-31,,0.0,0.0,0.0,CoreWeave Muskogee OK,United States,CoreWeave
+Anthropic Barber Lake,2022,2022-12-31,,0.0,0.0,0.0,Anthropic Barber Lake,United States,Cipher Mining
+CoreWeave Lancaster Greenfield site,2022,2022-12-31,,0.0,0.0,0.0,CoreWeave Lancaster Greenfield site,United States,CoreWeave
+Meta Kuna,2022,2022-12-31,2022-07-01,0.0,0.0,0.0,Meta Kuna,United States,Meta
+Google Red Oak,2022,2022-12-31,,0.0,0.0,0.0,Google Red Oak,United States,Google
+CoreWeave Marble NC,2022,2022-12-31,,0.0,0.0,0.0,CoreWeave Marble NC,United States,CoreWeave
+Google The Dalles,2022,2022-12-31,,0.0,0.0,0.0,Google The Dalles,United States,Google
+Microsoft SAT40,2022,2022-12-31,2018-12-28,0.0,0.0,0.0,Microsoft SAT40,United States,Microsoft
+China Unicom Hohhot,2022,2022-12-31,,0.0,0.0,0.0,China Unicom Hohhot,China,China Unicom
+OpenAI Stargate Wisconsin,2022,2022-12-31,,0.0,0.0,0.0,OpenAI Stargate Wisconsin,United States,Oracle
+Anthropic-Amazon New Carlisle,2022,2022-12-31,,0.0,0.0,0.0,Anthropic-Amazon New Carlisle,United States,Amazon
+Colossus 1,2022,2022-12-31,,0.0,0.0,0.0,Colossus 1,United States,SpaceXAI
+QTS Richmond 3,2022,2022-12-31,,0.0,0.0,0.0,QTS Richmond 3,United States,Unknown
+Anthropic River Bend,2022,2022-12-31,,0.0,0.0,0.0,Anthropic River Bend,United States,AI XPV Platform
+Core42 Lake Mariner,2022,2022-12-31,,0.0,0.0,0.0,Core42 Lake Mariner,United States,Core42
+Huawei Horinger,2022,2022-12-31,,0.0,0.0,0.0,Huawei Horinger,China,Huawei
+Mistral Bruyères-le-Châtel,2022,2022-12-31,,0.0,0.0,0.0,Mistral Bruyères-le-Châtel,France,Mistral AI
+CoreWeave Chester VA,2022,2022-12-31,,0.0,0.0,0.0,CoreWeave Chester VA,United States,CoreWeave
+Amazon Ridgeland,2022,2022-12-31,,0.0,0.0,0.0,Amazon Ridgeland,United States,Amazon
+Google Arcola,2022,2022-12-31,,0.0,0.0,0.0,Google Arcola,United States,Google
+QTS Eagle Mountain,2022,2022-12-31,,0.0,0.0,0.0,QTS Eagle Mountain,United States,Meta
+Google Fort Wayne,2022,2022-12-31,,0.0,0.0,0.0,Google Fort Wayne,United States,Google
+Meta Aiken,2022,2022-12-31,,0.0,0.0,0.0,Meta Aiken,United States,Meta
+VNET Bayin Ulanqab,2022,2022-12-31,,0.0,0.0,0.0,VNET Bayin Ulanqab,China,ByteDance
+Meta Bowling Green,2022,2022-12-31,,0.0,0.0,0.0,Meta Bowling Green,United States,Meta
+Google Waltham Cross,2022,2022-12-31,,0.0,0.0,0.0,Google Waltham Cross,United Kingdom,Google
+Google Midlothian,2022,2022-12-31,,0.0,0.0,0.0,Google Midlothian,United States,Google
+Meta Hyperion,2022,2022-12-31,,0.0,0.0,0.0,Meta Hyperion,United States,Meta
+Meta-QTS Hillsboro 2,2022,2022-12-31,2021-04-01,0.0,0.0,0.0,Meta-QTS Hillsboro 2,United States,Meta
+Microsoft Fairwater Wisconsin,2022,2022-12-31,,0.0,0.0,0.0,Microsoft Fairwater Wisconsin,United States,Microsoft
+Colossus 2,2022,2022-12-31,,0.0,0.0,0.0,Colossus 2,United States,SpaceXAI
+Google Storey County,2022,2022-12-31,2019-03-18,0.0,0.0,0.0,Google Storey County,United States,Google
+Google Lancaster,2022,2022-12-31,2021-10-01,0.0,0.0,0.0,Google Lancaster,United States,Google
+Microsoft Narvik Norway,2022,2022-12-31,,0.0,0.0,0.0,Microsoft Narvik Norway,Norway,Nscale
+DayOne Kempas,2022,2022-12-31,,0.0,0.0,0.0,DayOne Kempas,Malaysia,Unknown
+Meta Los Lunas,2022,2022-12-31,,0.0,0.0,0.0,Meta Los Lunas,United States,Meta
+Meta Eagle Mountain,2022,2022-12-31,,0.0,0.0,0.0,Meta Eagle Mountain,United States,Meta
+Crusoe Abilene Expansion,2022,2022-12-31,,0.0,0.0,0.0,Crusoe Abilene Expansion,United States,Microsoft
+Google Cedar Rapids,2022,2022-12-31,,0.0,0.0,0.0,Google Cedar Rapids,United States,Google
+Google Papillion,2022,2022-12-31,2022-10-16,0.0,0.0,0.0,Google Papillion,United States,Google
+Oracle Batam,2022,2022-12-31,2022-07-01,0.0,0.0,0.0,Oracle Batam,Indonesia,Oracle
+Anthropic Lake Mariner,2022,2022-12-31,,0.0,0.0,0.0,Anthropic Lake Mariner,United States,AI XPV Platform
+QTS Cedar Rapids,2022,2022-12-31,,0.0,0.0,0.0,QTS Cedar Rapids,United States,Meta
+Meta Huntsville,2022,2022-12-31,2021-12-13,0.0,0.0,0.0,Meta Huntsville,United States,Meta
+QTS Richmond 2,2022,2022-12-31,2022-04-01,0.0,0.0,0.0,QTS Richmond 2,United States,Unknown
+DayOne Nusajaya,2022,2022-12-31,,0.0,0.0,0.0,DayOne Nusajaya,Malaysia,Unknown
+Meta Sarpy,2022,2022-12-31,,0.0,0.0,0.0,Meta Sarpy,United States,Meta
+EcoDataCenter 2,2022,2022-12-31,,0.0,0.0,0.0,EcoDataCenter 2,Sweden,Mistral AI
+Coreweave Helios,2022,2022-12-31,,0.0,0.0,0.0,Coreweave Helios,United States,CoreWeave
+OpenAI Stargate Abilene,2022,2022-12-31,,0.0,0.0,0.0,OpenAI Stargate Abilene,United States,Oracle
+CoreWeave Ellendale ND,2022,2022-12-31,,0.0,0.0,0.0,CoreWeave Ellendale ND,United States,CoreWeave
+Google New Albany,2022,2022-12-31,2021-03-01,0.0,0.0,0.0,Google New Albany,United States,Google
+Microsoft Project Osmium,2022,2022-12-31,2021-01-01,57.0,7882.769075290551,1.818336,Microsoft Project Osmium,United States,Microsoft
+Goodnight,2022,2022-12-31,,0.0,0.0,0.0,Goodnight,United States,Google
+Meta Gallatin,2022,2022-12-31,,0.0,0.0,0.0,Meta Gallatin,United States,Meta
+Google Columbus,2022,2022-12-31,2021-10-01,0.0,0.0,0.0,Google Columbus,United States,Google
+YTL Johor,2022,2022-12-31,,0.0,0.0,0.0,YTL Johor,Malaysia,Unknown
+OpenAI Stargate Lordstown,2022,2022-12-31,,0.0,0.0,0.0,OpenAI Stargate Lordstown,United States,Softbank
+Anthropic Abernathy,2022,2022-12-31,,0.0,0.0,0.0,Anthropic Abernathy,United States,AI XPV Platform
+Meta Montgomery,2022,2022-12-31,,0.0,0.0,0.0,Meta Montgomery,United States,Meta
+CoreWeave Norway,2022,2022-12-31,,0.0,0.0,0.0,CoreWeave Norway,Norway,CoreWeave
+Google Omaha,2022,2022-12-31,2021-11-25,0.0,0.0,0.0,Google Omaha,United States,Google
+Meta Jeffersonville,2022,2022-12-31,,0.0,0.0,0.0,Meta Jeffersonville,United States,Meta
+Stream Phoenix,2022,2022-12-31,2022-10-30,0.0,0.0,0.0,Stream Phoenix,United States,Unknown
+Nscale Keflavik,2022,2022-12-31,2022-07-08,0.0,0.0,0.0,Nscale Keflavik,Iceland,Nscale
+OpenAI Stargate Milam,2022,2022-12-31,,0.0,0.0,0.0,OpenAI Stargate Milam,United States,Softbank
+Meta Prometheus,2022,2022-12-31,2022-04-14,0.0,0.0,0.0,Meta Prometheus,United States,Meta
+Meta Rosemount,2022,2022-12-31,,0.0,0.0,0.0,Meta Rosemount,United States,Meta
+AWS New Albany,2022,2022-12-31,2022-06-01,0.0,0.0,0.0,AWS New Albany,United States,Amazon
+OpenAI Stargate UAE,2022,2022-12-31,,0.0,0.0,0.0,OpenAI Stargate UAE,United Arab Emirates,G42
+Google Pryor (North),2022,2022-12-31,2019-08-01,0.0,0.0,0.0,Google Pryor (North),United States,Google
+China Mobile Horinger,2022,2022-12-31,,0.0,0.0,0.0,China Mobile Horinger,China,China Mobile
+Nebius Mantsala,2022,2022-12-31,,0.0,0.0,0.0,Nebius Mantsala,Finland,Nebius
+Microsoft-Nebius New Jersey,2022,2022-12-31,,0.0,0.0,0.0,Microsoft-Nebius New Jersey,United States,Nebius
+Google Kansas City East,2022,2022-12-31,,0.0,0.0,0.0,Google Kansas City East,United States,Google
+Southgate Melbourne,2022,2022-12-31,2022-12-26,0.0,0.0,0.0,Southgate Melbourne,Australia,Firmus
+Start Campus Sines Data Campus,2022,2022-12-31,2022-01-01,0.0,0.0,0.0,Start Campus Sines Data Campus,Portugal,Nscale
+Google Bristow,2022,2022-12-31,2021-07-01,0.0,0.0,0.0,Google Bristow,United States,Google
+xAI QTS Atlanta,2022,2022-12-31,,0.0,0.0,0.0,xAI QTS Atlanta,United States,SpaceXAI
+Meta Temple,2022,2022-12-31,2022-04-01,0.0,0.0,0.0,Meta Temple,United States,Meta
+Envision Galaxy Ulanqab,2022,2022-12-31,,0.0,0.0,0.0,Envision Galaxy Ulanqab,China,Unknown
+Microsoft Fairwater Atlanta,2022,2022-12-31,,0.0,0.0,0.0,Microsoft Fairwater Atlanta,United States,Microsoft
+Bridge Data Centres MY06,2022,2022-12-31,2022-12-31,25.0,6467.913087417888,0.719758,Bridge Data Centres MY06,Malaysia,ByteDance
+QTS Richmond 1,2022,2022-12-31,,0.0,0.0,0.0,QTS Richmond 1,United States,Unknown
+CoreWeave Dalton 1 & 2,2022,2022-12-31,,0.0,0.0,0.0,CoreWeave Dalton 1 & 2,United States,CoreWeave
+CoreWeave Denton TX,2022,2022-12-31,,0.0,0.0,0.0,CoreWeave Denton TX,United States,CoreWeave
+Vantage TX1,2022,2022-12-31,,0.0,0.0,0.0,Vantage TX1,United States,Unknown
+Alibaba Zhangbei,2022,2022-12-31,,0.0,0.0,0.0,Alibaba Zhangbei,China,Alibaba
+Microsoft SAT14,2022,2022-12-31,2022-02-18,0.0,0.0,0.0,Microsoft SAT14,United States,Microsoft
+Microsoft Goodyear,2022,2022-12-31,2021-06-21,0.0,0.0,0.0,Microsoft Goodyear,United States,Microsoft
+Google Lincoln,2022,2022-12-31,,0.0,0.0,0.0,Google Lincoln,United States,Google
+Amazon Madison Mega Site,2022,2022-12-31,,0.0,0.0,0.0,Amazon Madison Mega Site,United States,Amazon
+Huawei Wuhu,2022,2022-12-31,2022-12-01,0.0,0.0,0.0,Huawei Wuhu,China,Huawei
+OpenAI Stargate New Mexico,2022,2022-12-31,,0.0,0.0,0.0,OpenAI Stargate New Mexico,United States,Oracle
+OpenAI Stargate Shackelford,2022,2022-12-31,,0.0,0.0,0.0,OpenAI Stargate Shackelford,United States,Oracle
+Google Bristow,2023,2023-12-31,2021-07-01,0.0,0.0,0.0,Google Bristow,United States,Google
+Google Kansas City East,2023,2023-12-31,2023-12-01,0.0,0.0,0.0,Google Kansas City East,United States,Google
+QTS Cedar Rapids,2023,2023-12-31,,0.0,0.0,0.0,QTS Cedar Rapids,United States,Meta
+Google Cedar Rapids,2023,2023-12-31,,0.0,0.0,0.0,Google Cedar Rapids,United States,Google
+Microsoft Goodyear,2023,2023-12-31,2023-04-24,53.0,29156.13946437595,1.51528,Microsoft Goodyear,United States,Microsoft
+Meta Eagle Mountain,2023,2023-12-31,2023-08-01,0.0,0.0,0.0,Meta Eagle Mountain,United States,Meta
+Google Columbus,2023,2023-12-31,2023-07-01,0.0,0.0,0.0,Google Columbus,United States,Google
+Meta Sarpy,2023,2023-12-31,,0.0,0.0,0.0,Meta Sarpy,United States,Meta
+Google Arcola,2023,2023-12-31,,0.0,0.0,0.0,Google Arcola,United States,Google
+Start Campus Sines Data Campus,2023,2023-12-31,2022-01-01,0.0,0.0,0.0,Start Campus Sines Data Campus,Portugal,Nscale
+QTS Richmond 1,2023,2023-12-31,2023-11-02,0.0,0.0,0.0,QTS Richmond 1,United States,Unknown
+CoreWeave Chester VA,2023,2023-12-31,2023-09-18,0.0,0.0,0.0,CoreWeave Chester VA,United States,CoreWeave
+OpenAI Stargate Milam,2023,2023-12-31,,0.0,0.0,0.0,OpenAI Stargate Milam,United States,Softbank
+Envision Galaxy Ulanqab,2023,2023-12-31,,0.0,0.0,0.0,Envision Galaxy Ulanqab,China,Unknown
+Anthropic Lake Mariner,2023,2023-12-31,,0.0,0.0,0.0,Anthropic Lake Mariner,United States,AI XPV Platform
+Google Midlothian,2023,2023-12-31,2023-04-01,0.0,0.0,0.0,Google Midlothian,United States,Google
+CoreWeave Dalton 1 & 2,2023,2023-12-31,,0.0,0.0,0.0,CoreWeave Dalton 1 & 2,United States,CoreWeave
+Meta Huntsville,2023,2023-12-31,2021-12-13,0.0,0.0,0.0,Meta Huntsville,United States,Meta
+OpenAI Stargate Abilene,2023,2023-12-31,,0.0,0.0,0.0,OpenAI Stargate Abilene,United States,Oracle
+Microsoft SAT14,2023,2023-12-31,2022-02-18,0.0,0.0,0.0,Microsoft SAT14,United States,Microsoft
+EcoDataCenter 2,2023,2023-12-31,,0.0,0.0,0.0,EcoDataCenter 2,Sweden,Mistral AI
+OpenAI Stargate Lordstown,2023,2023-12-31,,0.0,0.0,0.0,OpenAI Stargate Lordstown,United States,Softbank
+Meta Bowling Green,2023,2023-12-31,,0.0,0.0,0.0,Meta Bowling Green,United States,Meta
+Goodnight,2023,2023-12-31,,0.0,0.0,0.0,Goodnight,United States,Google
+YTL Johor,2023,2023-12-31,2023-11-01,0.0,0.0,0.0,YTL Johor,Malaysia,Unknown
+Meta Gallatin,2023,2023-12-31,2023-09-11,0.0,0.0,0.0,Meta Gallatin,United States,Meta
+QTS Eagle Mountain,2023,2023-12-31,2023-10-01,0.0,0.0,0.0,QTS Eagle Mountain,United States,Meta
+Vantage TX1,2023,2023-12-31,2023-12-15,0.0,0.0,0.0,Vantage TX1,United States,Unknown
+Meta Aiken,2023,2023-12-31,,0.0,0.0,0.0,Meta Aiken,United States,Meta
+Meta Jeffersonville,2023,2023-12-31,,0.0,0.0,0.0,Meta Jeffersonville,United States,Meta
+Microsoft Project Osmium,2023,2023-12-31,2023-06-30,114.0,40576.04850934816,3.59879,Microsoft Project Osmium,United States,Microsoft
+Stream Phoenix,2023,2023-12-31,2022-10-30,0.0,0.0,0.0,Stream Phoenix,United States,Unknown
+Google Papillion,2023,2023-12-31,2023-01-23,95.0,21424.962102071757,2.992678,Google Papillion,United States,Google
+Oracle Batam,2023,2023-12-31,2022-07-01,0.0,0.0,0.0,Oracle Batam,Indonesia,Oracle
+Google New Albany,2023,2023-12-31,2021-03-01,0.0,0.0,0.0,Google New Albany,United States,Google
+Alibaba Zhangbei,2023,2023-12-31,,0.0,0.0,0.0,Alibaba Zhangbei,China,Alibaba
+CoreWeave Ellendale ND,2023,2023-12-31,2023-10-31,0.0,0.0,0.0,CoreWeave Ellendale ND,United States,CoreWeave
+Google Waltham Cross,2023,2023-12-31,,0.0,0.0,0.0,Google Waltham Cross,United Kingdom,Google
+Bridge Data Centres MY06,2023,2023-12-31,2023-05-30,79.0,20765.386558868115,2.310802,Bridge Data Centres MY06,Malaysia,ByteDance
+OpenAI Stargate New Mexico,2023,2023-12-31,,0.0,0.0,0.0,OpenAI Stargate New Mexico,United States,Oracle
+DayOne Nusajaya,2023,2023-12-31,2023-06-01,0.0,0.0,0.0,DayOne Nusajaya,Malaysia,Unknown
+Coreweave Helios,2023,2023-12-31,,0.0,0.0,0.0,Coreweave Helios,United States,CoreWeave
+Southgate Melbourne,2023,2023-12-31,2022-12-26,0.0,0.0,0.0,Southgate Melbourne,Australia,Firmus
+Anthropic Abernathy,2023,2023-12-31,,0.0,0.0,0.0,Anthropic Abernathy,United States,AI XPV Platform
+Colossus 2,2023,2023-12-31,,0.0,0.0,0.0,Colossus 2,United States,SpaceXAI
+Crusoe Abilene Expansion,2023,2023-12-31,,0.0,0.0,0.0,Crusoe Abilene Expansion,United States,Microsoft
+Amazon Ridgeland,2023,2023-12-31,,0.0,0.0,0.0,Amazon Ridgeland,United States,Amazon
+Core42 Lake Mariner,2023,2023-12-31,,0.0,0.0,0.0,Core42 Lake Mariner,United States,Core42
+Meta Hyperion,2023,2023-12-31,,0.0,0.0,0.0,Meta Hyperion,United States,Meta
+Anthropic-Amazon New Carlisle,2023,2023-12-31,,0.0,0.0,0.0,Anthropic-Amazon New Carlisle,United States,Amazon
+QTS Richmond 3,2023,2023-12-31,,0.0,0.0,0.0,QTS Richmond 3,United States,Unknown
+Google Omaha,2023,2023-12-31,2021-11-25,0.0,0.0,0.0,Google Omaha,United States,Google
+Colossus 1,2023,2023-12-31,,0.0,0.0,0.0,Colossus 1,United States,SpaceXAI
+Huawei Wuhu,2023,2023-12-31,2022-12-01,0.0,0.0,0.0,Huawei Wuhu,China,Huawei
+China Unicom Hohhot,2023,2023-12-31,2023-03-30,0.0,0.0,0.0,China Unicom Hohhot,China,China Unicom
+Google Lancaster,2023,2023-12-31,2021-10-01,0.0,0.0,0.0,Google Lancaster,United States,Google
+OpenAI Stargate Michigan,2023,2023-12-31,,0.0,0.0,0.0,OpenAI Stargate Michigan,United States,Oracle
+CoreWeave Denton TX,2023,2023-12-31,,0.0,0.0,0.0,CoreWeave Denton TX,United States,CoreWeave
+Google The Dalles,2023,2023-12-31,2023-03-01,0.0,0.0,0.0,Google The Dalles,United States,Google
+Anthropic Barber Lake,2023,2023-12-31,,0.0,0.0,0.0,Anthropic Barber Lake,United States,Cipher Mining
+Google Pryor (North),2023,2023-12-31,2019-08-01,0.0,0.0,0.0,Google Pryor (North),United States,Google
+Microsoft SAT40,2023,2023-12-31,2018-12-28,0.0,0.0,0.0,Microsoft SAT40,United States,Microsoft
+Microsoft Fairwater Atlanta,2023,2023-12-31,2023-04-09,0.0,0.0,0.0,Microsoft Fairwater Atlanta,United States,Microsoft
+Mistral Bruyères-le-Châtel,2023,2023-12-31,2023-04-05,0.0,0.0,0.0,Mistral Bruyères-le-Châtel,France,Mistral AI
+Google Lincoln,2023,2023-12-31,2023-06-01,0.0,0.0,0.0,Google Lincoln,United States,Google
+Microsoft Narvik Norway,2023,2023-12-31,2023-07-01,0.0,0.0,0.0,Microsoft Narvik Norway,Norway,Nscale
+STACK Infrastructure NVA02,2023,2023-12-31,2019-10-19,0.0,0.0,0.0,STACK Infrastructure NVA02,United States,Unknown
+QTS Richmond 2,2023,2023-12-31,2022-04-01,0.0,0.0,0.0,QTS Richmond 2,United States,Unknown
+Microsoft-Nebius New Jersey,2023,2023-12-31,,0.0,0.0,0.0,Microsoft-Nebius New Jersey,United States,Nebius
+Google Council Bluffs (East),2023,2023-12-31,2022-09-06,0.0,0.0,0.0,Google Council Bluffs (East),United States,Google
+DayOne Kempas,2023,2023-12-31,2023-11-11,0.0,0.0,0.0,DayOne Kempas,Malaysia,Unknown
+Amazon Madison Mega Site,2023,2023-12-31,2023-10-02,0.0,0.0,0.0,Amazon Madison Mega Site,United States,Amazon
+OpenAI Stargate Shackelford,2023,2023-12-31,,0.0,0.0,0.0,OpenAI Stargate Shackelford,United States,Oracle
+Nscale Keflavik,2023,2023-12-31,2023-05-01,0.0,0.0,0.0,Nscale Keflavik,Iceland,Nscale
+Anthropic River Bend,2023,2023-12-31,,0.0,0.0,0.0,Anthropic River Bend,United States,AI XPV Platform
+VNET Bayin Ulanqab,2023,2023-12-31,,0.0,0.0,0.0,VNET Bayin Ulanqab,China,ByteDance
+CoreWeave Norway,2023,2023-12-31,,0.0,0.0,0.0,CoreWeave Norway,Norway,CoreWeave
+Google Mesa,2023,2023-12-31,2023-08-01,0.0,0.0,0.0,Google Mesa,United States,Google
+CoreWeave Muskogee OK,2023,2023-12-31,,0.0,0.0,0.0,CoreWeave Muskogee OK,United States,CoreWeave
+Meta Rosemount,2023,2023-12-31,,0.0,0.0,0.0,Meta Rosemount,United States,Meta
+OpenAI Stargate Wisconsin,2023,2023-12-31,,0.0,0.0,0.0,OpenAI Stargate Wisconsin,United States,Oracle
+Nebius Mantsala,2023,2023-12-31,,0.0,0.0,0.0,Nebius Mantsala,Finland,Nebius
+Huawei Horinger,2023,2023-12-31,2023-10-08,0.0,0.0,0.0,Huawei Horinger,China,Huawei
+Google Storey County,2023,2023-12-31,2023-08-30,107.0,35219.807983830215,3.068442,Google Storey County,United States,Google
+AWS Berwick,2023,2023-12-31,2023-01-17,0.0,0.0,0.0,AWS Berwick,United States,Amazon
+Meta Kuna,2023,2023-12-31,2022-07-01,0.0,0.0,0.0,Meta Kuna,United States,Meta
+xAI QTS Atlanta,2023,2023-12-31,,0.0,0.0,0.0,xAI QTS Atlanta,United States,SpaceXAI
+Meta-QTS Hillsboro 2,2023,2023-12-31,2023-08-02,61.0,30959.750025265286,1.7046899999999998,Meta-QTS Hillsboro 2,United States,Meta
+Meta Prometheus,2023,2023-12-31,2022-04-14,0.0,0.0,0.0,Meta Prometheus,United States,Meta
+Meta Temple,2023,2023-12-31,2023-04-01,0.0,0.0,0.0,Meta Temple,United States,Meta
+OpenAI Stargate UAE,2023,2023-12-31,,0.0,0.0,0.0,OpenAI Stargate UAE,United Arab Emirates,G42
+Google Fort Wayne,2023,2023-12-31,,0.0,0.0,0.0,Google Fort Wayne,United States,Google
+Google Red Oak,2023,2023-12-31,2023-04-30,0.0,0.0,0.0,Google Red Oak,United States,Google
+Microsoft Fairwater Wisconsin,2023,2023-12-31,2023-07-14,0.0,0.0,0.0,Microsoft Fairwater Wisconsin,United States,Microsoft
+AWS New Albany,2023,2023-12-31,2022-06-01,0.0,0.0,0.0,AWS New Albany,United States,Amazon
+CoreWeave Marble NC,2023,2023-12-31,,0.0,0.0,0.0,CoreWeave Marble NC,United States,CoreWeave
+Meta Los Lunas,2023,2023-12-31,,0.0,0.0,0.0,Meta Los Lunas,United States,Meta
+China Mobile Horinger,2023,2023-12-31,2023-03-01,0.0,0.0,0.0,China Mobile Horinger,China,China Mobile
+Meta Montgomery,2023,2023-12-31,,0.0,0.0,0.0,Meta Montgomery,United States,Meta
+CoreWeave Lancaster Greenfield site,2023,2023-12-31,,0.0,0.0,0.0,CoreWeave Lancaster Greenfield site,United States,CoreWeave
+Meta Cheyenne,2023,2023-12-31,,0.0,0.0,0.0,Meta Cheyenne,United States,Meta
+Meta-QTS Hillsboro 2,2024,2024-12-31,2024-11-08,243.0,123839.0,6.818759999999999,Meta-QTS Hillsboro 2,United States,Meta
+Mistral Bruyères-le-Châtel,2024,2024-12-31,2023-04-05,0.0,0.0,0.0,Mistral Bruyères-le-Châtel,France,Mistral AI
+China Mobile Horinger,2024,2024-12-31,2024-08-19,0.0,0.0,0.0,China Mobile Horinger,China,China Mobile
+Vantage TX1,2024,2024-12-31,2023-12-15,0.0,0.0,0.0,Vantage TX1,United States,Unknown
+Meta Bowling Green,2024,2024-12-31,2024-11-01,0.0,0.0,0.0,Meta Bowling Green,United States,Meta
+Google Lancaster,2024,2024-12-31,2024-01-01,82.0,34663.97170288024,2.5759760000000003,Google Lancaster,United States,Google
+QTS Eagle Mountain,2024,2024-12-31,2023-10-01,0.0,0.0,0.0,QTS Eagle Mountain,United States,Meta
+Meta Hyperion,2024,2024-12-31,2024-12-20,0.0,0.0,0.0,Meta Hyperion,United States,Meta
+Microsoft Narvik Norway,2024,2024-12-31,2023-07-01,0.0,0.0,0.0,Microsoft Narvik Norway,Norway,Nscale
+OpenAI Stargate Milam,2024,2024-12-31,,0.0,0.0,0.0,OpenAI Stargate Milam,United States,Softbank
+Google Waltham Cross,2024,2024-12-31,2024-01-01,0.0,0.0,0.0,Google Waltham Cross,United Kingdom,Google
+Alibaba Zhangbei,2024,2024-12-31,2024-05-01,0.0,0.0,0.0,Alibaba Zhangbei,China,Alibaba
+Google Arcola,2024,2024-12-31,2024-10-01,0.0,0.0,0.0,Google Arcola,United States,Google
+xAI QTS Atlanta,2024,2024-12-31,2024-01-23,0.0,0.0,0.0,xAI QTS Atlanta,United States,SpaceXAI
+Huawei Horinger,2024,2024-12-31,2023-10-08,0.0,0.0,0.0,Huawei Horinger,China,Huawei
+CoreWeave Lancaster Greenfield site,2024,2024-12-31,,0.0,0.0,0.0,CoreWeave Lancaster Greenfield site,United States,CoreWeave
+CoreWeave Marble NC,2024,2024-12-31,2024-06-25,0.0,0.0,0.0,CoreWeave Marble NC,United States,CoreWeave
+CoreWeave Norway,2024,2024-12-31,2024-01-23,0.0,0.0,0.0,CoreWeave Norway,Norway,CoreWeave
+Anthropic River Bend,2024,2024-12-31,,0.0,0.0,0.0,Anthropic River Bend,United States,AI XPV Platform
+Core42 Lake Mariner,2024,2024-12-31,2024-10-01,0.0,0.0,0.0,Core42 Lake Mariner,United States,Core42
+Nscale Keflavik,2024,2024-12-31,2023-05-01,0.0,0.0,0.0,Nscale Keflavik,Iceland,Nscale
+Huawei Wuhu,2024,2024-12-31,2022-12-01,0.0,0.0,0.0,Huawei Wuhu,China,Huawei
+China Unicom Hohhot,2024,2024-12-31,2024-12-31,6.0,22378.97928246589,0.151528,China Unicom Hohhot,China,China Unicom
+Anthropic Barber Lake,2024,2024-12-31,,0.0,0.0,0.0,Anthropic Barber Lake,United States,Cipher Mining
+Microsoft SAT40,2024,2024-12-31,2024-05-24,66.0,32390.096008084893,1.7804540000000002,Microsoft SAT40,United States,Microsoft
+OpenAI Stargate Michigan,2024,2024-12-31,,0.0,0.0,0.0,OpenAI Stargate Michigan,United States,Oracle
+Microsoft-Nebius New Jersey,2024,2024-12-31,2024-05-31,0.0,0.0,0.0,Microsoft-Nebius New Jersey,United States,Nebius
+Anthropic Abernathy,2024,2024-12-31,,0.0,0.0,0.0,Anthropic Abernathy,United States,AI XPV Platform
+OpenAI Stargate Shackelford,2024,2024-12-31,,0.0,0.0,0.0,OpenAI Stargate Shackelford,United States,Oracle
+STACK Infrastructure NVA02,2024,2024-12-31,2024-10-01,118.0,61141.99090449722,3.21997,STACK Infrastructure NVA02,United States,Unknown
+OpenAI Stargate Wisconsin,2024,2024-12-31,,0.0,0.0,0.0,OpenAI Stargate Wisconsin,United States,Oracle
+CoreWeave Dalton 1 & 2,2024,2024-12-31,2024-06-03,0.0,0.0,0.0,CoreWeave Dalton 1 & 2,United States,CoreWeave
+Nebius Mantsala,2024,2024-12-31,2024-10-08,48.0,25284.0,1.51528,Nebius Mantsala,Finland,Nebius
+CoreWeave Muskogee OK,2024,2024-12-31,2024-11-18,0.0,0.0,0.0,CoreWeave Muskogee OK,United States,CoreWeave
+Google Cedar Rapids,2024,2024-12-31,2024-06-14,0.0,0.0,0.0,Google Cedar Rapids,United States,Google
+Microsoft SAT14,2024,2024-12-31,2024-07-01,26.0,12986.356745831228,0.719758,Microsoft SAT14,United States,Microsoft
+Google Papillion,2024,2024-12-31,2024-08-03,284.0,100555.83628094998,8.978034,Google Papillion,United States,Google
+QTS Cedar Rapids,2024,2024-12-31,,0.0,0.0,0.0,QTS Cedar Rapids,United States,Meta
+Stream Phoenix,2024,2024-12-31,2022-10-30,0.0,0.0,0.0,Stream Phoenix,United States,Unknown
+Goodnight,2024,2024-12-31,,0.0,0.0,0.0,Goodnight,United States,Google
+Meta Gallatin,2024,2024-12-31,2023-09-11,0.0,0.0,0.0,Meta Gallatin,United States,Meta
+OpenAI Stargate Lordstown,2024,2024-12-31,,0.0,0.0,0.0,OpenAI Stargate Lordstown,United States,Softbank
+CoreWeave Ellendale ND,2024,2024-12-31,2023-10-31,0.0,0.0,0.0,CoreWeave Ellendale ND,United States,CoreWeave
+EcoDataCenter 2,2024,2024-12-31,,0.0,0.0,0.0,EcoDataCenter 2,Sweden,Mistral AI
+Southgate Melbourne,2024,2024-12-31,2022-12-26,0.0,0.0,0.0,Southgate Melbourne,Australia,Firmus
+OpenAI Stargate New Mexico,2024,2024-12-31,,0.0,0.0,0.0,OpenAI Stargate New Mexico,United States,Oracle
+Meta Sarpy,2024,2024-12-31,2024-08-01,0.0,0.0,0.0,Meta Sarpy,United States,Meta
+CoreWeave Chester VA,2024,2024-12-31,2024-04-30,38.0,22081.85952501263,1.022814,CoreWeave Chester VA,United States,CoreWeave
+Crusoe Abilene Expansion,2024,2024-12-31,,0.0,0.0,0.0,Crusoe Abilene Expansion,United States,Microsoft
+Start Campus Sines Data Campus,2024,2024-12-31,2024-10-31,0.0,0.0,0.0,Start Campus Sines Data Campus,Portugal,Nscale
+Oracle Batam,2024,2024-12-31,2022-07-01,0.0,0.0,0.0,Oracle Batam,Indonesia,Oracle
+AWS Berwick,2024,2024-12-31,2024-06-01,0.0,0.0,0.0,AWS Berwick,United States,Amazon
+Envision Galaxy Ulanqab,2024,2024-12-31,,0.0,0.0,0.0,Envision Galaxy Ulanqab,China,Unknown
+VNET Bayin Ulanqab,2024,2024-12-31,2024-03-25,0.0,0.0,0.0,VNET Bayin Ulanqab,China,ByteDance
+Meta Aiken,2024,2024-12-31,2024-05-30,0.0,0.0,0.0,Meta Aiken,United States,Meta
+Meta Rosemount,2024,2024-12-31,2024-02-01,0.0,0.0,0.0,Meta Rosemount,United States,Meta
+Amazon Ridgeland,2024,2024-12-31,2024-02-24,0.0,0.0,0.0,Amazon Ridgeland,United States,Amazon
+QTS Richmond 3,2024,2024-12-31,2024-04-01,0.0,0.0,0.0,QTS Richmond 3,United States,Unknown
+Google Columbus,2024,2024-12-31,2024-04-01,78.0,32794.34057604851,2.46233,Google Columbus,United States,Google
+Google Lincoln,2024,2024-12-31,2023-06-01,0.0,0.0,0.0,Google Lincoln,United States,Google
+Meta Montgomery,2024,2024-12-31,2024-03-01,0.0,0.0,0.0,Meta Montgomery,United States,Meta
+Anthropic-Amazon New Carlisle,2024,2024-12-31,2024-06-10,0.0,0.0,0.0,Anthropic-Amazon New Carlisle,United States,Amazon
+Meta Temple,2024,2024-12-31,2023-04-01,0.0,0.0,0.0,Meta Temple,United States,Meta
+Amazon Madison Mega Site,2024,2024-12-31,2023-10-02,0.0,0.0,0.0,Amazon Madison Mega Site,United States,Amazon
+Google Mesa,2024,2024-12-31,2023-08-01,0.0,0.0,0.0,Google Mesa,United States,Google
+Google Council Bluffs (East),2024,2024-12-31,2024-11-19,95.0,48660.93986862052,2.992678,Google Council Bluffs (East),United States,Google
+Meta Huntsville,2024,2024-12-31,2021-12-13,0.0,0.0,0.0,Meta Huntsville,United States,Meta
+CoreWeave Denton TX,2024,2024-12-31,2024-11-01,0.0,0.0,0.0,CoreWeave Denton TX,United States,CoreWeave
+Meta Eagle Mountain,2024,2024-12-31,2023-08-01,0.0,0.0,0.0,Meta Eagle Mountain,United States,Meta
+Google Kansas City East,2024,2024-12-31,2024-10-01,0.0,0.0,0.0,Google Kansas City East,United States,Google
+Meta Prometheus,2024,2024-12-31,2022-04-14,0.0,0.0,0.0,Meta Prometheus,United States,Meta
+QTS Richmond 2,2024,2024-12-31,2024-06-23,0.0,0.0,0.0,QTS Richmond 2,United States,Unknown
+Microsoft Fairwater Wisconsin,2024,2024-12-31,2023-07-14,0.0,0.0,0.0,Microsoft Fairwater Wisconsin,United States,Microsoft
+Google Pryor (North),2024,2024-12-31,2024-07-19,63.0,26376.958059626075,2.007746,Google Pryor (North),United States,Google
+Coreweave Helios,2024,2024-12-31,,0.0,0.0,0.0,Coreweave Helios,United States,CoreWeave
+Colossus 1,2024,2024-12-31,2024-09-02,181.0,100000.0,5.265598000000001,Colossus 1,United States,SpaceXAI
+Google Red Oak,2024,2024-12-31,2023-04-30,0.0,0.0,0.0,Google Red Oak,United States,Google
+YTL Johor,2024,2024-12-31,2023-11-01,0.0,0.0,0.0,YTL Johor,Malaysia,Unknown
+Meta Jeffersonville,2024,2024-12-31,2024-02-01,0.0,0.0,0.0,Meta Jeffersonville,United States,Meta
+Microsoft Goodyear,2024,2024-12-31,2023-04-24,53.0,29156.13946437595,1.51528,Microsoft Goodyear,United States,Microsoft
+Microsoft Fairwater Atlanta,2024,2024-12-31,2023-04-09,0.0,0.0,0.0,Microsoft Fairwater Atlanta,United States,Microsoft
+Google Bristow,2024,2024-12-31,2024-04-29,104.0,43895.6038403234,3.2957339999999995,Google Bristow,United States,Google
+Google Midlothian,2024,2024-12-31,2024-10-01,0.0,0.0,0.0,Google Midlothian,United States,Google
+Microsoft Project Osmium,2024,2024-12-31,2023-06-30,114.0,40576.04850934816,3.59879,Microsoft Project Osmium,United States,Microsoft
+Meta Cheyenne,2024,2024-12-31,2024-05-01,0.0,0.0,0.0,Meta Cheyenne,United States,Meta
+QTS Richmond 1,2024,2024-12-31,2024-06-23,132.0,67710.96513390601,3.5609080000000004,QTS Richmond 1,United States,Unknown
+Google Omaha,2024,2024-12-31,2024-11-19,189.0,88428.49924204143,5.985356,Google Omaha,United States,Google
+Google Fort Wayne,2024,2024-12-31,2024-09-13,0.0,0.0,0.0,Google Fort Wayne,United States,Google
+Meta Kuna,2024,2024-12-31,2022-07-01,0.0,0.0,0.0,Meta Kuna,United States,Meta
+Colossus 2,2024,2024-12-31,,0.0,0.0,0.0,Colossus 2,United States,SpaceXAI
+Google New Albany,2024,2024-12-31,2024-09-13,173.0,72764.02223345124,5.455007999999999,Google New Albany,United States,Google
+Google Storey County,2024,2024-12-31,2023-08-30,107.0,35219.807983830215,3.068442,Google Storey County,United States,Google
+Meta Los Lunas,2024,2024-12-31,2024-07-24,0.0,0.0,0.0,Meta Los Lunas,United States,Meta
+Bridge Data Centres MY06,2024,2024-12-31,2024-11-05,148.0,65485.093481556345,4.318548,Bridge Data Centres MY06,Malaysia,ByteDance
+Google The Dalles,2024,2024-12-31,2023-03-01,0.0,0.0,0.0,Google The Dalles,United States,Google
+DayOne Kempas,2024,2024-12-31,2023-11-11,0.0,0.0,0.0,DayOne Kempas,Malaysia,Unknown
+Anthropic Lake Mariner,2024,2024-12-31,,0.0,0.0,0.0,Anthropic Lake Mariner,United States,AI XPV Platform
+DayOne Nusajaya,2024,2024-12-31,2024-12-31,70.0,34399.727134916626,1.8941,DayOne Nusajaya,Malaysia,Unknown
+OpenAI Stargate Abilene,2024,2024-12-31,2024-05-31,0.0,0.0,0.0,OpenAI Stargate Abilene,United States,Oracle
+AWS New Albany,2024,2024-12-31,2024-12-01,136.0,92470.9449216776,4.280666,AWS New Albany,United States,Amazon
+OpenAI Stargate UAE,2024,2024-12-31,,0.0,0.0,0.0,OpenAI Stargate UAE,United Arab Emirates,G42
+Meta Montgomery,2025,2025-12-31,2025-07-04,0.0,0.0,0.0,Meta Montgomery,United States,Meta
+Southgate Melbourne,2025,2025-12-31,2025-10-28,0.0,0.0,0.0,Southgate Melbourne,Australia,Firmus
+Huawei Horinger,2025,2025-12-31,2025-06-11,53.0,19002.67812026276,1.6061968,Huawei Horinger,China,Huawei
+DayOne Kempas,2025,2025-12-31,2025-09-15,0.0,0.0,0.0,DayOne Kempas,Malaysia,Unknown
+Google New Albany,2025,2025-12-31,2025-10-14,400.0,323900.9600808489,12.614706,Google New Albany,United States,Google
+Stream Phoenix,2025,2025-12-31,2022-10-30,0.0,0.0,0.0,Stream Phoenix,United States,Unknown
+Coreweave Helios,2025,2025-12-31,2025-08-27,0.0,0.0,0.0,Coreweave Helios,United States,CoreWeave
+OpenAI Stargate Milam,2025,2025-12-31,2025-09-27,0.0,0.0,0.0,OpenAI Stargate Milam,United States,Softbank
+CoreWeave Lancaster Greenfield site,2025,2025-12-31,2025-07-15,0.0,0.0,0.0,CoreWeave Lancaster Greenfield site,United States,CoreWeave
+EcoDataCenter 2,2025,2025-12-31,2025-09-01,0.0,0.0,0.0,EcoDataCenter 2,Sweden,Mistral AI
+Google Red Oak,2025,2025-12-31,2025-08-25,93.0,108135.4219302678,2.916914,Google Red Oak,United States,Google
+Meta Sarpy,2025,2025-12-31,2024-08-01,0.0,0.0,0.0,Meta Sarpy,United States,Meta
+CoreWeave Ellendale ND,2025,2025-12-31,2025-11-24,88.0,93481.55634158666,2.5759760000000003,CoreWeave Ellendale ND,United States,CoreWeave
+Meta Kuna,2025,2025-12-31,2022-07-01,0.0,0.0,0.0,Meta Kuna,United States,Meta
+Google The Dalles,2025,2025-12-31,2025-03-07,93.0,67710.96513390601,2.916914,Google The Dalles,United States,Google
+Meta Jeffersonville,2025,2025-12-31,2024-02-01,0.0,0.0,0.0,Meta Jeffersonville,United States,Meta
+Microsoft Fairwater Wisconsin,2025,2025-12-31,2025-09-26,0.0,0.0,0.0,Microsoft Fairwater Wisconsin,United States,Microsoft
+Anthropic Lake Mariner,2025,2025-12-31,2025-06-11,0.0,0.0,0.0,Anthropic Lake Mariner,United States,AI XPV Platform
+Google Pryor (North),2025,2025-12-31,2025-10-19,63.0,26376.958059626075,2.007746,Google Pryor (North),United States,Google
+Google Kansas City East,2025,2025-12-31,2025-11-01,0.0,0.0,0.0,Google Kansas City East,United States,Google
+Microsoft-Nebius New Jersey,2025,2025-12-31,2025-12-15,0.0,0.0,0.0,Microsoft-Nebius New Jersey,United States,Nebius
+Oracle Batam,2025,2025-12-31,2025-10-01,43.0,40424.4567963618,1.2501060000000002,Oracle Batam,Indonesia,Oracle
+OpenAI Stargate Lordstown,2025,2025-12-31,2025-10-12,0.0,0.0,0.0,OpenAI Stargate Lordstown,United States,Softbank
+DayOne Nusajaya,2025,2025-12-31,2024-12-31,70.0,34399.727134916626,1.8941,DayOne Nusajaya,Malaysia,Unknown
+AWS New Albany,2025,2025-12-31,2024-12-01,136.0,92470.9449216776,4.280666,AWS New Albany,United States,Amazon
+Amazon Ridgeland,2025,2025-12-31,2025-10-04,0.0,0.0,0.0,Amazon Ridgeland,United States,Amazon
+Nebius Mantsala,2025,2025-12-31,2025-11-14,48.0,25284.0,1.51528,Nebius Mantsala,Finland,Nebius
+Crusoe Abilene Expansion,2025,2025-12-31,2025-11-02,0.0,0.0,0.0,Crusoe Abilene Expansion,United States,Microsoft
+Google Lincoln,2025,2025-12-31,2025-10-23,0.0,0.0,0.0,Google Lincoln,United States,Google
+Meta Cheyenne,2025,2025-12-31,2025-01-30,0.0,0.0,0.0,Meta Cheyenne,United States,Meta
+Meta Temple,2025,2025-12-31,2025-12-09,198.0,173247.6719844078,5.758064,Meta Temple,United States,Meta
+CoreWeave Marble NC,2025,2025-12-31,2024-06-25,0.0,0.0,0.0,CoreWeave Marble NC,United States,CoreWeave
+CoreWeave Muskogee OK,2025,2025-12-31,2024-11-18,0.0,0.0,0.0,CoreWeave Muskogee OK,United States,CoreWeave
+AWS Berwick,2025,2025-12-31,2025-09-09,66.0,35320.86912582112,1.7804540000000002,AWS Berwick,United States,Amazon
+CoreWeave Chester VA,2025,2025-12-31,2025-01-22,38.0,22081.85952501263,1.022814,CoreWeave Chester VA,United States,CoreWeave
+Envision Galaxy Ulanqab,2025,2025-12-31,2025-08-01,0.0,0.0,0.0,Envision Galaxy Ulanqab,China,Unknown
+CoreWeave Norway,2025,2025-12-31,2025-07-27,55.0,50773.11773623042,1.591044,CoreWeave Norway,Norway,CoreWeave
+Meta Huntsville,2025,2025-12-31,2025-11-04,0.0,0.0,0.0,Meta Huntsville,United States,Meta
+Google Mesa,2025,2025-12-31,2025-09-07,126.0,110156.6447700859,3.40938,Google Mesa,United States,Google
+OpenAI Stargate Michigan,2025,2025-12-31,2025-12-04,0.0,0.0,0.0,OpenAI Stargate Michigan,United States,Oracle
+Meta Hyperion,2025,2025-12-31,2025-10-19,0.0,0.0,0.0,Meta Hyperion,United States,Meta
+Microsoft Narvik Norway,2025,2025-12-31,2025-08-01,0.0,0.0,0.0,Microsoft Narvik Norway,Norway,Nscale
+OpenAI Stargate New Mexico,2025,2025-12-31,2025-10-01,0.0,0.0,0.0,OpenAI Stargate New Mexico,United States,Oracle
+Google Omaha,2025,2025-12-31,2025-10-21,189.0,88428.49924204143,5.985356,Google Omaha,United States,Google
+Microsoft Fairwater Atlanta,2025,2025-12-31,2025-10-14,433.0,387981.9443658413,12.160122,Microsoft Fairwater Atlanta,United States,Microsoft
+Microsoft Project Osmium,2025,2025-12-31,2025-10-08,228.0,155634.15866599293,7.19758,Microsoft Project Osmium,United States,Microsoft
+Meta Aiken,2025,2025-12-31,2024-05-30,0.0,0.0,0.0,Meta Aiken,United States,Meta
+Anthropic Abernathy,2025,2025-12-31,2025-12-01,0.0,0.0,0.0,Anthropic Abernathy,United States,AI XPV Platform
+Mistral Bruyères-le-Châtel,2025,2025-12-31,2023-04-05,0.0,0.0,0.0,Mistral Bruyères-le-Châtel,France,Mistral AI
+QTS Richmond 3,2025,2025-12-31,2025-12-31,0.0,0.0,0.0,QTS Richmond 3,United States,Unknown
+Meta Rosemount,2025,2025-12-31,2024-02-01,0.0,0.0,0.0,Meta Rosemount,United States,Meta
+Google Waltham Cross,2025,2025-12-31,2025-09-01,124.0,123799.898938858,3.333616,Google Waltham Cross,United Kingdom,Google
+CoreWeave Dalton 1 & 2,2025,2025-12-31,2025-08-29,0.0,0.0,0.0,CoreWeave Dalton 1 & 2,United States,CoreWeave
+Google Midlothian,2025,2025-12-31,2024-10-01,0.0,0.0,0.0,Google Midlothian,United States,Google
+OpenAI Stargate Abilene,2025,2025-12-31,2025-12-24,288.0,254674.0778170793,7.803692,OpenAI Stargate Abilene,United States,Oracle
+QTS Cedar Rapids,2025,2025-12-31,2025-10-27,0.0,0.0,0.0,QTS Cedar Rapids,United States,Meta
+Nscale Keflavik,2025,2025-12-31,2023-05-01,0.0,0.0,0.0,Nscale Keflavik,Iceland,Nscale
+CoreWeave Denton TX,2025,2025-12-31,2025-12-31,94.0,64679.13087417888,2.538094,CoreWeave Denton TX,United States,CoreWeave
+VNET Bayin Ulanqab,2025,2025-12-31,2025-12-01,252.0,122789.28751894896,8.371922,VNET Bayin Ulanqab,China,ByteDance
+Meta-QTS Hillsboro 2,2025,2025-12-31,2025-04-14,243.0,123839.0,6.818759999999999,Meta-QTS Hillsboro 2,United States,Meta
+Bridge Data Centres MY06,2025,2025-12-31,2025-09-23,315.0,221051.54118241536,9.205326,Bridge Data Centres MY06,Malaysia,ByteDance
+China Unicom Hohhot,2025,2025-12-31,2025-10-06,26.0,30108.135421930267,0.7955220000000001,China Unicom Hohhot,China,China Unicom
+Google Storey County,2025,2025-12-31,2025-09-28,214.0,133906.01313794847,6.0990020000000005,Google Storey County,United States,Google
+Alibaba Zhangbei,2025,2025-12-31,2025-12-23,102.0,15967.660434562911,3.21997,Alibaba Zhangbei,China,Alibaba
+Microsoft SAT40,2025,2025-12-31,2025-12-01,106.0,64679.13087417888,2.84115,Microsoft SAT40,United States,Microsoft
+Google Cedar Rapids,2025,2025-12-31,2025-12-29,0.0,0.0,0.0,Google Cedar Rapids,United States,Google
+QTS Richmond 1,2025,2025-12-31,2025-12-31,333.0,242546.7407781708,9.015916,QTS Richmond 1,United States,Unknown
+Google Lancaster,2025,2025-12-31,2025-10-31,164.0,130368.8731682668,5.189834,Google Lancaster,United States,Google
+xAI QTS Atlanta,2025,2025-12-31,2025-08-21,24.0,11470.43961596766,0.6564840742199999,xAI QTS Atlanta,United States,SpaceXAI
+Colossus 2,2025,2025-12-31,2025-10-19,323.0,277918.1404749874,9.053798,Colossus 2,United States,SpaceXAI
+QTS Eagle Mountain,2025,2025-12-31,2025-09-08,0.0,0.0,0.0,QTS Eagle Mountain,United States,Meta
+Start Campus Sines Data Campus,2025,2025-12-31,2024-10-31,0.0,0.0,0.0,Start Campus Sines Data Campus,Portugal,Nscale
+OpenAI Stargate UAE,2025,2025-12-31,2025-11-16,0.0,0.0,0.0,OpenAI Stargate UAE,United Arab Emirates,G42
+Google Fort Wayne,2025,2025-12-31,2025-10-01,0.0,0.0,0.0,Google Fort Wayne,United States,Google
+Meta Bowling Green,2025,2025-12-31,2024-11-01,0.0,0.0,0.0,Meta Bowling Green,United States,Meta
+OpenAI Stargate Wisconsin,2025,2025-12-31,,0.0,0.0,0.0,OpenAI Stargate Wisconsin,United States,Oracle
+Amazon Madison Mega Site,2025,2025-12-31,2025-10-04,341.0,214348.14354550533,10.758488,Amazon Madison Mega Site,United States,Amazon
+Microsoft SAT14,2025,2025-12-31,2025-08-03,26.0,12986.356745831228,0.719758,Microsoft SAT14,United States,Microsoft
+Anthropic River Bend,2025,2025-12-31,2025-09-01,0.0,0.0,0.0,Anthropic River Bend,United States,AI XPV Platform
+Colossus 1,2025,2025-12-31,2025-11-07,442.0,275795.85649317835,12.87988,Colossus 1,United States,SpaceXAI
+STACK Infrastructure NVA02,2025,2025-12-31,2024-10-01,118.0,61141.99090449722,3.21997,STACK Infrastructure NVA02,United States,Unknown
+Core42 Lake Mariner,2025,2025-12-31,2025-10-01,19.0,19858.51440121273,0.606112,Core42 Lake Mariner,United States,Core42
+Google Papillion,2025,2025-12-31,2025-11-03,284.0,100555.83628094998,8.978034,Google Papillion,United States,Google
+YTL Johor,2025,2025-12-31,2025-11-03,26.0,24194.037392622537,0.75764,YTL Johor,Malaysia,Unknown
+Anthropic-Amazon New Carlisle,2025,2025-12-31,2025-12-23,751.0,471450.2273875695,23.714132,Anthropic-Amazon New Carlisle,United States,Amazon
+Google Bristow,2025,2025-12-31,2025-04-29,208.0,120248.61040929765,6.591467999999999,Google Bristow,United States,Google
+Vantage TX1,2025,2025-12-31,2023-12-15,0.0,0.0,0.0,Vantage TX1,United States,Unknown
+Meta Prometheus,2025,2025-12-31,2025-10-14,99.0,86623.83527033855,2.879032,Meta Prometheus,United States,Meta
+Meta Los Lunas,2025,2025-12-31,2024-07-24,0.0,0.0,0.0,Meta Los Lunas,United States,Meta
+QTS Richmond 2,2025,2025-12-31,2025-12-31,202.0,138959.0702374937,5.455007999999999,QTS Richmond 2,United States,Unknown
+Anthropic Barber Lake,2025,2025-12-31,2025-11-29,0.0,0.0,0.0,Anthropic Barber Lake,United States,Cipher Mining
+Microsoft Goodyear,2025,2025-12-31,2025-11-12,263.0,205154.1182415361,7.652164000000001,Microsoft Goodyear,United States,Microsoft
+Google Arcola,2025,2025-12-31,2025-09-08,0.0,0.0,0.0,Google Arcola,United States,Google
+Meta Gallatin,2025,2025-12-31,2023-09-11,0.0,0.0,0.0,Meta Gallatin,United States,Meta
+Meta Eagle Mountain,2025,2025-12-31,2025-12-07,179.0,151354.21930267813,5.038306,Meta Eagle Mountain,United States,Meta
+China Mobile Horinger,2025,2025-12-31,2025-08-01,0.0,0.0,0.0,China Mobile Horinger,China,China Mobile
+Goodnight,2025,2025-12-31,2025-12-23,0.0,0.0,0.0,Goodnight,United States,Google
+Google Columbus,2025,2025-12-31,2025-10-01,260.0,211217.7867609904,8.182512,Google Columbus,United States,Google
+Google Council Bluffs (East),2025,2025-12-31,2025-07-19,190.0,145528.04446690247,5.985356,Google Council Bluffs (East),United States,Google
+OpenAI Stargate Shackelford,2025,2025-12-31,2025-08-01,0.0,0.0,0.0,OpenAI Stargate Shackelford,United States,Oracle
+Huawei Wuhu,2025,2025-12-31,2025-11-01,202.0,36010.30823648307,5.909592,Huawei Wuhu,China,Huawei
+STACK Infrastructure NVA02,2026,2026-12-31,2026-02-14,118.0,61141.99090449722,3.21997,STACK Infrastructure NVA02,United States,Unknown
+Goodnight,2026,2026-12-31,2026-04-16,0.0,0.0,0.0,Goodnight,United States,Google
+Microsoft-Nebius New Jersey,2026,2026-12-31,2026-07-12,70.0,56846.89236988378,1.8941,Microsoft-Nebius New Jersey,United States,Nebius
+Google Cedar Rapids,2026,2026-12-31,2026-12-31,105.0,193466.397170288,3.2957339999999995,Google Cedar Rapids,United States,Google
+Microsoft SAT40,2026,2026-12-31,2026-02-04,106.0,64679.13087417888,2.84115,Microsoft SAT40,United States,Microsoft
+Google Columbus,2026,2026-12-31,2026-08-05,364.0,331985.85144012125,11.478246,Google Columbus,United States,Google
+QTS Richmond 2,2026,2026-12-31,2026-05-14,252.0,182920.66700353715,6.818759999999999,QTS Richmond 2,United States,Unknown
+Google Lincoln,2026,2026-12-31,2026-05-12,170.0,197574.53259221828,5.341361999999999,Google Lincoln,United States,Google
+EcoDataCenter 2,2026,2026-12-31,2026-08-17,0.0,0.0,0.0,EcoDataCenter 2,Sweden,Mistral AI
+Meta Los Lunas,2026,2026-12-31,2026-10-26,147.0,133906.01313794847,4.470076,Meta Los Lunas,United States,Meta
+Meta Jeffersonville,2026,2026-12-31,2026-06-04,241.0,203132.89540171804,6.742996,Meta Jeffersonville,United States,Meta
+Huawei Wuhu,2026,2026-12-31,2026-12-31,468.0,119460.83880747852,13.63752,Huawei Wuhu,China,Huawei
+Vantage TX1,2026,2026-12-31,2026-02-15,44.8,38706.417382516425,1.212224,Vantage TX1,United States,Unknown
+Anthropic Barber Lake,2026,2026-12-31,2026-12-30,244.0,234461.84941889843,6.3641760000000005,Anthropic Barber Lake,United States,Cipher Mining
+Amazon Madison Mega Site,2026,2026-12-31,2026-06-04,341.0,214348.14354550533,10.758488,Amazon Madison Mega Site,United States,Amazon
+China Mobile Horinger,2026,2026-12-31,2026-08-18,93.8,34916.6245578575,2.727504,China Mobile Horinger,China,China Mobile
+Anthropic Abernathy,2026,2026-12-31,2026-12-31,240.0,234461.84941889843,6.3641760000000005,Anthropic Abernathy,United States,AI XPV Platform
+Mistral Bruyères-le-Châtel,2026,2026-12-31,2026-07-04,44.0,34866.09398686205,1.174342,Mistral Bruyères-le-Châtel,France,Mistral AI
+Google Council Bluffs (East),2026,2026-12-31,2026-07-07,284.0,255684.6892369884,8.978034,Google Council Bluffs (East),United States,Google
+Google Bristow,2026,2026-12-31,2026-05-20,286.0,209860.5356240525,9.015916,Google Bristow,United States,Google
+Meta Rosemount,2026,2026-12-31,2026-06-19,241.0,215675.11520970188,6.742996,Meta Rosemount,United States,Meta
+Nscale Keflavik,2026,2026-12-31,2026-12-31,13.28,11642.243557352198,0.38677522,Nscale Keflavik,Iceland,Nscale
+Bridge Data Centres MY06,2026,2026-12-31,2026-09-13,315.0,221051.54118241536,9.205326,Bridge Data Centres MY06,Malaysia,ByteDance
+CoreWeave Denton TX,2026,2026-12-31,2026-09-01,367.0,252652.85497726125,9.925084,CoreWeave Denton TX,United States,CoreWeave
+Alibaba Zhangbei,2026,2026-12-31,2026-01-03,203.0,31884.79029813037,6.402058,Alibaba Zhangbei,China,Alibaba
+xAI QTS Atlanta,2026,2026-12-31,2026-07-10,24.0,11470.43961596766,0.6564840742199999,xAI QTS Atlanta,United States,SpaceXAI
+QTS Richmond 1,2026,2026-12-31,2026-02-13,333.0,242546.7407781708,9.015916,QTS Richmond 1,United States,Unknown
+Start Campus Sines Data Campus,2026,2026-12-31,2026-08-16,40.0,31834.259727134915,1.2501060000000002,Start Campus Sines Data Campus,Portugal,Nscale
+CoreWeave Dalton 1 & 2,2026,2026-12-31,2026-02-20,40.0,32238.504295098533,1.060696,CoreWeave Dalton 1 & 2,United States,CoreWeave
+Google Omaha,2026,2026-12-31,2026-06-30,284.0,198585.14401212733,8.978034,Google Omaha,United States,Google
+Colossus 1,2026,2026-12-31,2026-06-15,425.0,275795.85649317835,12.87988,Colossus 1,United States,SpaceXAI
+Microsoft Goodyear,2026,2026-12-31,2026-04-27,263.0,205154.1182415361,7.652164000000001,Microsoft Goodyear,United States,Microsoft
+Google New Albany,2026,2026-12-31,2026-05-18,400.0,323900.9600808489,12.614706,Google New Albany,United States,Google
+AWS New Albany,2026,2026-12-31,2026-05-18,255.0,201111.6725619,8.068866,AWS New Albany,United States,Amazon
+CoreWeave Norway,2026,2026-12-31,2026-08-15,55.0,50773.11773623042,1.591044,CoreWeave Norway,Norway,CoreWeave
+Crusoe Abilene Expansion,2026,2026-12-31,2026-01-15,0.0,0.0,0.0,Crusoe Abilene Expansion,United States,Microsoft
+Anthropic Lake Mariner,2026,2026-12-31,2026-10-31,245.0,292829.71197574533,7.955219999999999,Anthropic Lake Mariner,United States,AI XPV Platform
+Nebius Mantsala,2026,2026-12-31,2026-06-29,90.0,48527.92066700354,2.84115,Nebius Mantsala,Finland,Nebius
+Meta Temple,2026,2026-12-31,2026-09-30,231.0,202472.98777125112,6.742996,Meta Temple,United States,Meta
+Microsoft SAT14,2026,2026-12-31,2026-03-31,66.0,45174.33046993431,1.7804540000000002,Microsoft SAT14,United States,Microsoft
+CoreWeave Muskogee OK,2026,2026-12-31,2026-12-31,98.0,90955.02779181403,2.65174,CoreWeave Muskogee OK,United States,CoreWeave
+Google Mesa,2026,2026-12-31,2026-08-15,237.0,289540.17180394137,6.932405999999999,Google Mesa,United States,Google
+Google Kansas City East,2026,2026-12-31,2026-08-01,126.0,202627.5896917635,3.97761,Google Kansas City East,United States,Google
+Southgate Melbourne,2026,2026-12-31,2026-08-09,57.0,46488.12531581607,1.553162,Southgate Melbourne,Australia,Firmus
+CoreWeave Lancaster Greenfield site,2026,2026-12-31,2026-07-13,0.0,0.0,0.0,CoreWeave Lancaster Greenfield site,United States,CoreWeave
+Stream Phoenix,2026,2026-12-31,2026-05-01,77.0,46134.4113188479,2.424448,Stream Phoenix,United States,Unknown
+Google Red Oak,2026,2026-12-31,2026-12-01,185.0,279434.0576048509,5.8338280000000005,Google Red Oak,United States,Google
+Anthropic River Bend,2026,2026-12-31,2026-10-09,0.0,0.0,0.0,Anthropic River Bend,United States,AI XPV Platform
+Envision Galaxy Ulanqab,2026,2026-12-31,2026-11-01,153.0,47931.27842344619,4.470076,Envision Galaxy Ulanqab,China,Unknown
+Google The Dalles,2026,2026-12-31,2026-04-29,185.0,175341.0813542193,5.8338280000000005,Google The Dalles,United States,Google
+Google Fort Wayne,2026,2026-12-31,2026-12-01,207.0,383021.72814552806,6.553585999999999,Google Fort Wayne,United States,Google
+CoreWeave Ellendale ND,2026,2026-12-31,2026-12-31,114.0,300151.59171298635,3.333616,CoreWeave Ellendale ND,United States,CoreWeave
+Google Midlothian,2026,2026-12-31,2026-07-01,123.0,143580.85118746842,3.901846,Google Midlothian,United States,Google
+Google Arcola,2026,2026-12-31,2026-06-16,93.0,108135.4219302678,2.916914,Google Arcola,United States,Google
+OpenAI Stargate New Mexico,2026,2026-12-31,2026-06-22,0.0,0.0,0.0,OpenAI Stargate New Mexico,United States,Oracle
+Google Waltham Cross,2026,2026-12-31,2026-04-23,124.0,123799.898938858,3.333616,Google Waltham Cross,United Kingdom,Google
+Meta Huntsville,2026,2026-12-31,2026-06-02,198.0,166760.9903991915,5.530772,Meta Huntsville,United States,Meta
+DayOne Kempas,2026,2026-12-31,2026-10-01,590.3683296,480638.7064173825,15.974523615648,DayOne Kempas,Malaysia,Unknown
+Google Pryor (North),2026,2026-12-31,2026-09-06,442.0,636685.1945426983,13.940576,Google Pryor (North),United States,Google
+Huawei Horinger,2026,2026-12-31,2026-12-22,270.5,103644.264780192,8.1976648,Huawei Horinger,China,Huawei
+Meta Kuna,2026,2026-12-31,2026-06-01,198.0,173247.67205659422,5.758064,Meta Kuna,United States,Meta
+OpenAI Stargate Wisconsin,2026,2026-12-31,2026-07-24,0.0,0.0,0.0,OpenAI Stargate Wisconsin,United States,Oracle
+Microsoft Narvik Norway,2026,2026-12-31,2026-12-31,124.0,265285.4977261243,3.485144,Microsoft Narvik Norway,Norway,Nscale
+CoreWeave Chester VA,2026,2026-12-31,2026-05-20,114.0,88428.49924204143,3.106324,CoreWeave Chester VA,United States,CoreWeave
+Meta Aiken,2026,2026-12-31,2026-11-05,168.0,147043.96159676605,4.8867780000000005,Meta Aiken,United States,Meta
+VNET Bayin Ulanqab,2026,2026-12-31,2026-05-06,252.0,122789.28751894896,8.371922,VNET Bayin Ulanqab,China,ByteDance
+Google Papillion,2026,2026-12-31,2026-05-04,284.0,100555.83628094998,8.978034,Google Papillion,United States,Google
+YTL Johor,2026,2026-12-31,2026-07-13,155.0,153532.0869125821,4.280666,YTL Johor,Malaysia,Unknown
+Anthropic-Amazon New Carlisle,2026,2026-12-31,2026-10-19,1244.0,818428.4992420415,39.283634,Anthropic-Amazon New Carlisle,United States,Amazon
+AWS Berwick,2026,2026-12-31,2026-08-01,139.0,81354.21930267812,4.091256,AWS Berwick,United States,Amazon
+OpenAI Stargate Lordstown,2026,2026-12-31,2026-07-30,0.0,0.0,0.0,OpenAI Stargate Lordstown,United States,Softbank
+Meta Cheyenne,2026,2026-12-31,2026-07-25,182.0,172814.5528044467,5.758064,Meta Cheyenne,United States,Meta
+Meta Prometheus,2026,2026-12-31,2026-11-30,878.0,770145.528044467,25.608232,Meta Prometheus,United States,Meta
+Meta Eagle Mountain,2026,2026-12-31,2026-05-02,179.0,151354.21930267813,5.038306,Meta Eagle Mountain,United States,Meta
+DayOne Nusajaya,2026,2026-12-31,2026-10-02,662.0,583836.7862556847,17.918186,DayOne Nusajaya,Malaysia,Unknown
+Oracle Batam,2026,2026-12-31,2026-05-06,94.0,84386.05356240526,2.727504,Oracle Batam,Indonesia,Oracle
+OpenAI Stargate Shackelford,2026,2026-12-31,2026-09-04,0.0,0.0,0.0,OpenAI Stargate Shackelford,United States,Oracle
+OpenAI Stargate Michigan,2026,2026-12-31,2026-03-12,0.0,0.0,0.0,OpenAI Stargate Michigan,United States,Oracle
+Meta Hyperion,2026,2026-12-31,2026-09-19,0.0,0.0,0.0,Meta Hyperion,United States,Meta
+OpenAI Stargate Abilene,2026,2026-12-31,2026-11-01,1154.0,1018696.3112683172,31.214768,OpenAI Stargate Abilene,United States,Oracle
+Meta Montgomery,2026,2026-12-31,2026-06-18,199.0,174517.43304699342,5.795946,Meta Montgomery,United States,Meta
+Microsoft Fairwater Atlanta,2026,2026-12-31,2026-06-14,859.0,768768.7220818596,24.092952,Microsoft Fairwater Atlanta,United States,Microsoft
+OpenAI Stargate UAE,2026,2026-12-31,2026-12-01,280.0,252652.85497726125,7.5764,OpenAI Stargate UAE,United Arab Emirates,G42
+OpenAI Stargate Milam,2026,2026-12-31,2026-03-23,0.0,0.0,0.0,OpenAI Stargate Milam,United States,Softbank
+China Unicom Hohhot,2026,2026-12-31,2026-12-31,184.0,91411.19403739262,5.568654,China Unicom Hohhot,China,China Unicom
+QTS Eagle Mountain,2026,2026-12-31,2026-12-31,274.0,231311.268317332,7.690046000000001,QTS Eagle Mountain,United States,Meta
+Google Storey County,2026,2026-12-31,2026-04-13,214.0,133906.01313794847,6.0990020000000005,Google Storey County,United States,Google
+QTS Richmond 3,2026,2026-12-31,2026-05-14,202.0,174835.77564426477,5.455007999999999,QTS Richmond 3,United States,Unknown
+Meta Bowling Green,2026,2026-12-31,2026-07-30,0.0,0.0,0.0,Meta Bowling Green,United States,Meta
+Google Lancaster,2026,2026-12-31,2026-03-12,164.0,130368.8731682668,5.189834,Google Lancaster,United States,Google
+Coreweave Helios,2026,2026-12-31,2026-08-30,200.0,159551.768236855,5.000424000000001,Coreweave Helios,United States,CoreWeave
+Meta-QTS Hillsboro 2,2026,2026-12-31,2026-04-17,243.0,123839.0,6.818759999999999,Meta-QTS Hillsboro 2,United States,Meta
+Core42 Lake Mariner,2026,2026-12-31,2026-07-23,58.0,71753.4108135422,2.197156,Core42 Lake Mariner,United States,Core42
+Colossus 2,2026,2026-12-31,2026-10-28,1680.0,1475492.6730672056,47.200972,Colossus 2,United States,SpaceXAI
+Amazon Ridgeland,2026,2026-12-31,2026-05-15,273.0,171298.6356745831,8.637096,Amazon Ridgeland,United States,Amazon
+CoreWeave Marble NC,2026,2026-12-31,2026-05-06,91.0,78827.6907529055,2.46233,CoreWeave Marble NC,United States,CoreWeave
+Meta Gallatin,2026,2026-12-31,2026-08-24,114.0,99545.22486104092,3.2957339999999995,Meta Gallatin,United States,Meta
+Microsoft Project Osmium,2026,2026-12-31,2026-06-16,228.0,155634.15866599293,7.19758,Microsoft Project Osmium,United States,Microsoft
+Microsoft Fairwater Wisconsin,2026,2026-12-31,2026-05-15,442.0,445679.63617988885,13.978458,Microsoft Fairwater Wisconsin,United States,Microsoft
+QTS Cedar Rapids,2026,2026-12-31,2026-12-31,627.0,510478.8246513189,16.971136,QTS Cedar Rapids,United States,Meta
+Meta Sarpy,2026,2026-12-31,2026-08-02,105.0,91965.63921172309,3.03056,Meta Sarpy,United States,Meta
+Google Papillion,2027,2027-12-31,2026-05-04,284.0,100555.83628094998,8.978034,Google Papillion,United States,Google
+Meta Prometheus,2027,2027-12-31,2027-07-14,1128.0,988984.6892369884,32.881575999999995,Meta Prometheus,United States,Meta
+Anthropic Barber Lake,2027,2027-12-31,2027-04-30,300.0,288529.5603840323,7.841574,Anthropic Barber Lake,United States,Cipher Mining
+Microsoft Project Osmium,2027,2027-12-31,2026-06-16,228.0,155634.15866599293,7.19758,Microsoft Project Osmium,United States,Microsoft
+Microsoft SAT14,2027,2027-12-31,2026-03-31,66.0,45174.33046993431,1.7804540000000002,Microsoft SAT14,United States,Microsoft
+Vantage TX1,2027,2027-12-31,2027-08-31,179.2,154623.54724608388,4.848896,Vantage TX1,United States,Unknown
+Stream Phoenix,2027,2027-12-31,2026-05-01,77.0,46134.4113188479,2.424448,Stream Phoenix,United States,Unknown
+Anthropic River Bend,2027,2027-12-31,2027-12-31,330.0,341586.6599292572,9.28109,Anthropic River Bend,United States,AI XPV Platform
+YTL Johor,2027,2027-12-31,2026-07-13,155.0,153532.0869125821,4.280666,YTL Johor,Malaysia,Unknown
+OpenAI Stargate New Mexico,2027,2027-12-31,2026-06-22,0.0,0.0,0.0,OpenAI Stargate New Mexico,United States,Oracle
+Google Red Oak,2027,2027-12-31,2026-12-01,185.0,279434.0576048509,5.8338280000000005,Google Red Oak,United States,Google
+Microsoft Goodyear,2027,2027-12-31,2026-04-27,263.0,205154.1182415361,7.652164000000001,Microsoft Goodyear,United States,Microsoft
+Meta Gallatin,2027,2027-12-31,2026-08-24,114.0,99545.22486104092,3.2957339999999995,Meta Gallatin,United States,Meta
+OpenAI Stargate Milam,2027,2027-12-31,2026-03-23,0.0,0.0,0.0,OpenAI Stargate Milam,United States,Softbank
+Google Bristow,2027,2027-12-31,2026-05-20,286.0,209860.5356240525,9.015916,Google Bristow,United States,Google
+Google Cedar Rapids,2027,2027-12-31,2027-05-23,314.0,670136.4325416877,9.887202,Google Cedar Rapids,United States,Google
+Colossus 1,2027,2027-12-31,2026-06-15,425.0,275795.85649317835,12.87988,Colossus 1,United States,SpaceXAI
+Meta Los Lunas,2027,2027-12-31,2026-10-26,147.0,133906.01313794847,4.470076,Meta Los Lunas,United States,Meta
+Start Campus Sines Data Campus,2027,2027-12-31,2027-09-30,280.0,540677.109651339,8.826506,Start Campus Sines Data Campus,Portugal,Nscale
+QTS Eagle Mountain,2027,2027-12-31,2027-07-01,411.0,346968.16574027285,11.516128,QTS Eagle Mountain,United States,Meta
+Google Storey County,2027,2027-12-31,2027-06-30,389.0,540677.109651339,11.3646,Google Storey County,United States,Google
+Google Lancaster,2027,2027-12-31,2026-03-12,164.0,130368.8731682668,5.189834,Google Lancaster,United States,Google
+QTS Richmond 1,2027,2027-12-31,2026-02-13,333.0,242546.7407781708,9.015916,QTS Richmond 1,United States,Unknown
+xAI QTS Atlanta,2027,2027-12-31,2026-07-10,24.0,11470.43961596766,0.6564840742199999,xAI QTS Atlanta,United States,SpaceXAI
+Alibaba Zhangbei,2027,2027-12-31,2026-01-03,203.0,31884.79029813037,6.402058,Alibaba Zhangbei,China,Alibaba
+Colossus 2,2027,2027-12-31,2027-03-05,2395.0,2122283.9818089944,67.27843200000001,Colossus 2,United States,SpaceXAI
+CoreWeave Denton TX,2027,2027-12-31,2027-05-31,395.0,271854.4719555331,10.682724,CoreWeave Denton TX,United States,CoreWeave
+QTS Cedar Rapids,2027,2027-12-31,2027-11-15,1587.0,2250548.600358449,42.920306,QTS Cedar Rapids,United States,Meta
+Google Midlothian,2027,2027-12-31,2026-07-01,123.0,143580.85118746842,3.901846,Google Midlothian,United States,Google
+Bridge Data Centres MY06,2027,2027-12-31,2026-09-13,315.0,221051.54118241536,9.205326,Bridge Data Centres MY06,Malaysia,ByteDance
+Meta-QTS Hillsboro 2,2027,2027-12-31,2026-04-17,243.0,123839.0,6.818759999999999,Meta-QTS Hillsboro 2,United States,Meta
+Google Arcola,2027,2027-12-31,2026-06-16,93.0,108135.4219302678,2.916914,Google Arcola,United States,Google
+CoreWeave Dalton 1 & 2,2027,2027-12-31,2026-02-20,40.0,32238.504295098533,1.060696,CoreWeave Dalton 1 & 2,United States,CoreWeave
+Nscale Keflavik,2027,2027-12-31,2026-12-31,13.28,11642.243557352198,0.38677522,Nscale Keflavik,Iceland,Nscale
+Google Waltham Cross,2027,2027-12-31,2026-04-23,124.0,123799.898938858,3.333616,Google Waltham Cross,United Kingdom,Google
+Google Council Bluffs (East),2027,2027-12-31,2026-07-07,284.0,255684.6892369884,8.978034,Google Council Bluffs (East),United States,Google
+OpenAI Stargate Wisconsin,2027,2027-12-31,2026-07-24,0.0,0.0,0.0,OpenAI Stargate Wisconsin,United States,Oracle
+Mistral Bruyères-le-Châtel,2027,2027-12-31,2026-07-04,44.0,34866.09398686205,1.174342,Mistral Bruyères-le-Châtel,France,Mistral AI
+Meta Aiken,2027,2027-12-31,2026-11-05,168.0,147043.96159676605,4.8867780000000005,Meta Aiken,United States,Meta
+Meta Rosemount,2027,2027-12-31,2026-06-19,241.0,215675.11520970188,6.742996,Meta Rosemount,United States,Meta
+Coreweave Helios,2027,2027-12-31,2026-08-30,200.0,159551.768236855,5.000424000000001,Coreweave Helios,United States,CoreWeave
+VNET Bayin Ulanqab,2027,2027-12-31,2027-09-01,798.0,388074.78524507326,26.5174,VNET Bayin Ulanqab,China,ByteDance
+Anthropic-Amazon New Carlisle,2027,2027-12-31,2026-10-19,1244.0,818428.4992420415,39.283634,Anthropic-Amazon New Carlisle,United States,Amazon
+China Mobile Horinger,2027,2027-12-31,2027-07-01,468.3,130368.8731682668,13.63752,China Mobile Horinger,China,China Mobile
+OpenAI Stargate Shackelford,2027,2027-12-31,2027-11-18,588.0,1066195.0480040424,15.910439999999998,OpenAI Stargate Shackelford,United States,Oracle
+Meta Eagle Mountain,2027,2027-12-31,2026-05-02,179.0,151354.21930267813,5.038306,Meta Eagle Mountain,United States,Meta
+Amazon Madison Mega Site,2027,2027-12-31,2027-03-01,478.0,300087.4009637075,10.758488,Amazon Madison Mega Site,United States,Amazon
+OpenAI Stargate Abilene,2027,2027-12-31,2026-11-01,1154.0,1018696.3112683172,31.214768,OpenAI Stargate Abilene,United States,Oracle
+Anthropic Abernathy,2027,2027-12-31,2026-12-31,240.0,234461.84941889843,6.3641760000000005,Anthropic Abernathy,United States,AI XPV Platform
+Meta Jeffersonville,2027,2027-12-31,2026-06-04,241.0,203132.89540171804,6.742996,Meta Jeffersonville,United States,Meta
+Google The Dalles,2027,2027-12-31,2026-04-29,185.0,175341.0813542193,5.8338280000000005,Google The Dalles,United States,Google
+Meta Cheyenne,2027,2027-12-31,2027-02-15,249.0,235977.766548762,7.841574,Meta Cheyenne,United States,Meta
+CoreWeave Norway,2027,2027-12-31,2026-08-15,55.0,50773.11773623042,1.591044,CoreWeave Norway,Norway,CoreWeave
+AWS Berwick,2027,2027-12-31,2027-08-01,212.0,145022.73875694795,6.402058,AWS Berwick,United States,Amazon
+AWS New Albany,2027,2027-12-31,2027-07-01,405.0,351692.77412834764,12.804116,AWS New Albany,United States,Amazon
+Crusoe Abilene Expansion,2027,2027-12-31,2027-11-11,941.0,1707933.299646286,25.456704,Crusoe Abilene Expansion,United States,Microsoft
+CoreWeave Ellendale ND,2027,2027-12-31,2027-06-01,520.0,505305.7099545225,15.1528,CoreWeave Ellendale ND,United States,CoreWeave
+Microsoft Narvik Norway,2027,2027-12-31,2026-12-31,124.0,265285.4977261243,3.485144,Microsoft Narvik Norway,Norway,Nscale
+Google New Albany,2027,2027-12-31,2026-05-18,400.0,323900.9600808489,12.614706,Google New Albany,United States,Google
+Meta Kuna,2027,2027-12-31,2026-06-01,198.0,173247.67205659422,5.758064,Meta Kuna,United States,Meta
+Huawei Wuhu,2027,2027-12-31,2027-12-01,589.0,151419.40373926226,17.160546,Huawei Wuhu,China,Huawei
+Huawei Horinger,2027,2027-12-31,2026-12-22,270.5,103644.264780192,8.1976648,Huawei Horinger,China,Huawei
+Google Omaha,2027,2027-12-31,2026-06-30,284.0,198585.14401212733,8.978034,Google Omaha,United States,Google
+DayOne Kempas,2027,2027-12-31,2026-10-01,590.3683296,480638.7064173825,15.974523615648,DayOne Kempas,Malaysia,Unknown
+EcoDataCenter 2,2027,2027-12-31,2027-06-30,34.0,69460.58615462355,0.909168,EcoDataCenter 2,Sweden,Mistral AI
+DayOne Nusajaya,2027,2027-12-31,2026-10-02,662.0,583836.7862556847,17.918186,DayOne Nusajaya,Malaysia,Unknown
+Microsoft-Nebius New Jersey,2027,2027-12-31,2026-07-12,70.0,56846.89236988378,1.8941,Microsoft-Nebius New Jersey,United States,Nebius
+Meta Montgomery,2027,2027-12-31,2027-02-23,465.0,407486.10409297625,13.561756,Meta Montgomery,United States,Meta
+Google Lincoln,2027,2027-12-31,2027-10-01,339.0,672056.5942395149,10.720606,Google Lincoln,United States,Google
+Google Columbus,2027,2027-12-31,2027-07-01,464.0,576048.5093481556,14.622452,Google Columbus,United States,Google
+CoreWeave Marble NC,2027,2027-12-31,2026-05-06,91.0,78827.6907529055,2.46233,CoreWeave Marble NC,United States,CoreWeave
+Microsoft Fairwater Wisconsin,2027,2027-12-31,2027-02-20,885.0,889338.0495199596,27.919034,Microsoft Fairwater Wisconsin,United States,Microsoft
+Goodnight,2027,2027-12-31,2027-10-01,1294.1,2278928.7518948964,38.109292,Goodnight,United States,Google
+STACK Infrastructure NVA02,2027,2027-12-31,2026-02-14,118.0,61141.99090449722,3.21997,STACK Infrastructure NVA02,United States,Unknown
+QTS Richmond 3,2027,2027-12-31,2027-02-13,336.0,291056.08893380495,9.09168,QTS Richmond 3,United States,Unknown
+Core42 Lake Mariner,2027,2027-12-31,2026-07-23,58.0,71753.4108135422,2.197156,Core42 Lake Mariner,United States,Core42
+Meta Bowling Green,2027,2027-12-31,2027-04-01,220.0,197001.0106114199,6.174766,Meta Bowling Green,United States,Meta
+QTS Richmond 2,2027,2027-12-31,2026-05-14,252.0,182920.66700353715,6.818759999999999,QTS Richmond 2,United States,Unknown
+Google Fort Wayne,2027,2027-12-31,2027-08-28,621.0,1399696.8165740273,19.622876,Google Fort Wayne,United States,Google
+Microsoft SAT40,2027,2027-12-31,2026-02-04,106.0,64679.13087417888,2.84115,Microsoft SAT40,United States,Microsoft
+China Unicom Hohhot,2027,2027-12-31,2027-08-15,542.0,143803.18494188983,15.645266,China Unicom Hohhot,China,China Unicom
+Meta Hyperion,2027,2027-12-31,2026-09-19,0.0,0.0,0.0,Meta Hyperion,United States,Meta
+Oracle Batam,2027,2027-12-31,2026-05-06,94.0,84386.05356240526,2.727504,Oracle Batam,Indonesia,Oracle
+OpenAI Stargate UAE,2027,2027-12-31,2026-12-01,280.0,252652.85497726125,7.5764,OpenAI Stargate UAE,United Arab Emirates,G42
+Anthropic Lake Mariner,2027,2027-12-31,2027-03-31,441.0,527084.3860535624,14.319396,Anthropic Lake Mariner,United States,AI XPV Platform
+Meta Huntsville,2027,2027-12-31,2026-06-02,198.0,166760.9903991915,5.530772,Meta Huntsville,United States,Meta
+Meta Sarpy,2027,2027-12-31,2026-08-02,105.0,91965.63921172309,3.03056,Meta Sarpy,United States,Meta
+Envision Galaxy Ulanqab,2027,2027-12-31,2027-12-01,612.0,169868.62051541184,17.80454,Envision Galaxy Ulanqab,China,Unknown
+OpenAI Stargate Michigan,2027,2027-12-31,2026-03-12,0.0,0.0,0.0,OpenAI Stargate Michigan,United States,Oracle
+Google Pryor (North),2027,2027-12-31,2026-09-06,442.0,636685.1945426983,13.940576,Google Pryor (North),United States,Google
+Google Mesa,2027,2027-12-31,2026-08-15,237.0,289540.17180394137,6.932405999999999,Google Mesa,United States,Google
+Southgate Melbourne,2027,2027-12-31,2026-08-09,57.0,46488.12531581607,1.553162,Southgate Melbourne,Australia,Firmus
+OpenAI Stargate Lordstown,2027,2027-12-31,2027-03-01,300.0,545730.1667508843,8.106748,OpenAI Stargate Lordstown,United States,Softbank
+CoreWeave Lancaster Greenfield site,2027,2027-12-31,2027-06-30,124.0,232945.93228903488,3.485144,CoreWeave Lancaster Greenfield site,United States,CoreWeave
+CoreWeave Muskogee OK,2027,2027-12-31,2027-12-31,181.0,198079.8383021728,5.795946,CoreWeave Muskogee OK,United States,CoreWeave
+CoreWeave Chester VA,2027,2027-12-31,2027-06-30,197.0,125821.1217786761,4.280666,CoreWeave Chester VA,United States,CoreWeave
+Google Kansas City East,2027,2027-12-31,2026-08-01,126.0,202627.5896917635,3.97761,Google Kansas City East,United States,Google
+Meta Temple,2027,2027-12-31,2026-09-30,231.0,202472.98777125112,6.742996,Meta Temple,United States,Meta
+Microsoft Fairwater Atlanta,2027,2027-12-31,2026-06-14,859.0,768768.7220818596,24.092952,Microsoft Fairwater Atlanta,United States,Microsoft
+Amazon Ridgeland,2027,2027-12-31,2027-02-09,341.0,214249.62102071755,10.758488,Amazon Ridgeland,United States,Amazon
+Nebius Mantsala,2027,2027-12-31,2027-12-31,196.0,226233.83274381,5.492889999999999,Nebius Mantsala,Finland,Nebius
+Google Cedar Rapids,2028,2028-12-31,2027-05-23,314.0,670136.4325416877,9.887202,Google Cedar Rapids,United States,Google
+Google Mesa,2028,2028-12-31,2026-08-15,237.0,289540.17180394137,6.932405999999999,Google Mesa,United States,Google
+QTS Cedar Rapids,2028,2028-12-31,2027-11-15,1587.0,2250548.600358449,42.920306,QTS Cedar Rapids,United States,Meta
+CoreWeave Lancaster Greenfield site,2028,2028-12-31,2027-06-30,124.0,232945.93228903488,3.485144,CoreWeave Lancaster Greenfield site,United States,CoreWeave
+Colossus 2,2028,2028-12-31,2027-03-05,2395.0,2122283.9818089944,67.27843200000001,Colossus 2,United States,SpaceXAI
+OpenAI Stargate Milam,2028,2028-12-31,2028-12-31,1200.0,2496210.207175341,32.464873999999995,OpenAI Stargate Milam,United States,Softbank
+CoreWeave Denton TX,2028,2028-12-31,2027-05-31,395.0,271854.4719555331,10.682724,CoreWeave Denton TX,United States,CoreWeave
+xAI QTS Atlanta,2028,2028-12-31,2026-07-10,24.0,11470.43961596766,0.6564840742199999,xAI QTS Atlanta,United States,SpaceXAI
+OpenAI Stargate Michigan,2028,2028-12-31,2028-12-31,1383.0,2880242.5467407783,37.427416,OpenAI Stargate Michigan,United States,Oracle
+QTS Eagle Mountain,2028,2028-12-31,2027-07-01,411.0,346968.16574027285,11.516128,QTS Eagle Mountain,United States,Meta
+Goodnight,2028,2028-12-31,2027-10-01,1294.1,2278928.7518948964,38.109292,Goodnight,United States,Google
+Microsoft Fairwater Wisconsin,2028,2028-12-31,2028-05-13,2715.0,4527539.161192521,85.72696599999999,Microsoft Fairwater Wisconsin,United States,Microsoft
+Anthropic River Bend,2028,2028-12-31,2027-12-31,330.0,341586.6599292572,9.28109,Anthropic River Bend,United States,AI XPV Platform
+Microsoft Fairwater Atlanta,2028,2028-12-31,2026-06-14,859.0,768768.7220818596,24.092952,Microsoft Fairwater Atlanta,United States,Microsoft
+Google Fort Wayne,2028,2028-12-31,2028-06-23,1035.0,2940879.231935321,32.692166,Google Fort Wayne,United States,Google
+Meta Bowling Green,2028,2028-12-31,2028-01-01,570.0,855159.1712986357,15.986204,Meta Bowling Green,United States,Meta
+Google Columbus,2028,2028-12-31,2027-07-01,464.0,576048.5093481556,14.622452,Google Columbus,United States,Google
+Google Red Oak,2028,2028-12-31,2026-12-01,185.0,279434.0576048509,5.8338280000000005,Google Red Oak,United States,Google
+DayOne Nusajaya,2028,2028-12-31,2026-10-02,662.0,583836.7862556847,17.918186,DayOne Nusajaya,Malaysia,Unknown
+OpenAI Stargate Shackelford,2028,2028-12-31,2028-11-11,1960.0,4562910.560889338,53.0348,OpenAI Stargate Shackelford,United States,Oracle
+Anthropic Lake Mariner,2028,2028-12-31,2027-03-31,441.0,527084.3860535624,14.319396,Anthropic Lake Mariner,United States,AI XPV Platform
+Anthropic Abernathy,2028,2028-12-31,2026-12-31,240.0,234461.84941889843,6.3641760000000005,Anthropic Abernathy,United States,AI XPV Platform
+Microsoft Narvik Norway,2028,2028-12-31,2026-12-31,124.0,265285.4977261243,3.485144,Microsoft Narvik Norway,Norway,Nscale
+Anthropic-Amazon New Carlisle,2028,2028-12-31,2028-03-17,2310.0,1746038.4032339563,72.92285,Anthropic-Amazon New Carlisle,United States,Amazon
+CoreWeave Muskogee OK,2028,2028-12-31,2027-12-31,181.0,198079.8383021728,5.795946,CoreWeave Muskogee OK,United States,CoreWeave
+Google New Albany,2028,2028-12-31,2026-05-18,400.0,323900.9600808489,12.614706,Google New Albany,United States,Google
+OpenAI Stargate Lordstown,2028,2028-12-31,2027-03-01,300.0,545730.1667508843,8.106748,OpenAI Stargate Lordstown,United States,Softbank
+Meta Prometheus,2028,2028-12-31,2028-07-01,1328.0,1164336.5841334006,38.715404,Meta Prometheus,United States,Meta
+Google Pryor (North),2028,2028-12-31,2026-09-06,442.0,636685.1945426983,13.940576,Google Pryor (North),United States,Google
+Google Council Bluffs (East),2028,2028-12-31,2026-07-07,284.0,255684.6892369884,8.978034,Google Council Bluffs (East),United States,Google
+OpenAI Stargate Wisconsin,2028,2028-12-31,2028-12-31,1300.0,2627589.691763517,34.169564,OpenAI Stargate Wisconsin,United States,Oracle
+OpenAI Stargate New Mexico,2028,2028-12-31,2028-12-31,2450.0,5103587.670540676,66.2935,OpenAI Stargate New Mexico,United States,Oracle
+DayOne Kempas,2028,2028-12-31,2026-10-01,590.3683296,480638.7064173825,15.974523615648,DayOne Kempas,Malaysia,Unknown
+OpenAI Stargate Abilene,2028,2028-12-31,2026-11-01,1154.0,1018696.3112683172,31.214768,OpenAI Stargate Abilene,United States,Oracle
+Nscale Keflavik,2028,2028-12-31,2026-12-31,13.28,11642.243557352198,0.38677522,Nscale Keflavik,Iceland,Nscale
+EcoDataCenter 2,2028,2028-12-31,2028-06-30,67.0,138912.3294593229,1.818336,EcoDataCenter 2,Sweden,Mistral AI
+Meta Hyperion,2028,2028-12-31,2028-12-31,1508.0,2835795.8564931783,42.314194,Meta Hyperion,United States,Meta
+Colossus 1,2028,2028-12-31,2026-06-15,425.0,275795.85649317835,12.87988,Colossus 1,United States,SpaceXAI
+Anthropic Barber Lake,2028,2028-12-31,2027-04-30,300.0,288529.5603840323,7.841574,Anthropic Barber Lake,United States,Cipher Mining
+Crusoe Abilene Expansion,2028,2028-12-31,2027-11-11,941.0,1707933.299646286,25.456704,Crusoe Abilene Expansion,United States,Microsoft
+Vantage TX1,2028,2028-12-31,2027-08-31,179.2,154623.54724608388,4.848896,Vantage TX1,United States,Unknown
+China Unicom Hohhot,2028,2028-12-31,2027-08-15,542.0,143803.18494188983,15.645266,China Unicom Hohhot,China,China Unicom
+QTS Richmond 3,2028,2028-12-31,2027-02-13,336.0,291056.08893380495,9.09168,QTS Richmond 3,United States,Unknown
+YTL Johor,2028,2028-12-31,2028-08-01,389.0,585421.9302678121,10.758488,YTL Johor,Malaysia,Unknown
+Meta Cheyenne,2028,2028-12-31,2027-02-15,249.0,235977.766548762,7.841574,Meta Cheyenne,United States,Meta
+Google Papillion,2028,2028-12-31,2026-05-04,284.0,100555.83628094998,8.978034,Google Papillion,United States,Google
+Google Bristow,2028,2028-12-31,2026-05-20,286.0,209860.5356240525,9.015916,Google Bristow,United States,Google
+Microsoft Project Osmium,2028,2028-12-31,2026-06-16,228.0,155634.15866599293,7.19758,Microsoft Project Osmium,United States,Microsoft
+Meta Gallatin,2028,2028-12-31,2026-08-24,114.0,99545.22486104092,3.2957339999999995,Meta Gallatin,United States,Meta
+CoreWeave Marble NC,2028,2028-12-31,2026-05-06,91.0,78827.6907529055,2.46233,CoreWeave Marble NC,United States,CoreWeave
+AWS New Albany,2028,2028-12-31,2027-07-01,405.0,351692.77412834764,12.804116,AWS New Albany,United States,Amazon
+CoreWeave Norway,2028,2028-12-31,2026-08-15,55.0,50773.11773623042,1.591044,CoreWeave Norway,Norway,CoreWeave
+Coreweave Helios,2028,2028-12-31,2028-01-01,600.0,478655.3047105645,15.001272,Coreweave Helios,United States,CoreWeave
+CoreWeave Ellendale ND,2028,2028-12-31,2027-06-01,520.0,505305.7099545225,15.1528,CoreWeave Ellendale ND,United States,CoreWeave
+Microsoft SAT14,2028,2028-12-31,2026-03-31,66.0,45174.33046993431,1.7804540000000002,Microsoft SAT14,United States,Microsoft
+Microsoft Goodyear,2028,2028-12-31,2026-04-27,263.0,205154.1182415361,7.652164000000001,Microsoft Goodyear,United States,Microsoft
+China Mobile Horinger,2028,2028-12-31,2028-01-01,586.5,160687.21576553816,17.084782,China Mobile Horinger,China,China Mobile
+Meta Montgomery,2028,2028-12-31,2027-02-23,465.0,407486.10409297625,13.561756,Meta Montgomery,United States,Meta
+Meta Huntsville,2028,2028-12-31,2026-06-02,198.0,166760.9903991915,5.530772,Meta Huntsville,United States,Meta
+Stream Phoenix,2028,2028-12-31,2026-05-01,77.0,46134.4113188479,2.424448,Stream Phoenix,United States,Unknown
+Meta Sarpy,2028,2028-12-31,2026-08-02,105.0,91965.63921172309,3.03056,Meta Sarpy,United States,Meta
+Meta Jeffersonville,2028,2028-12-31,2026-06-04,241.0,203132.89540171804,6.742996,Meta Jeffersonville,United States,Meta
+Meta Temple,2028,2028-12-31,2026-09-30,231.0,202472.98777125112,6.742996,Meta Temple,United States,Meta
+CoreWeave Chester VA,2028,2028-12-31,2027-06-30,197.0,125821.1217786761,4.280666,CoreWeave Chester VA,United States,CoreWeave
+Nebius Mantsala,2028,2028-12-31,2027-12-31,196.0,226233.83274381,5.492889999999999,Nebius Mantsala,Finland,Nebius
+Southgate Melbourne,2028,2028-12-31,2026-08-09,57.0,46488.12531581607,1.553162,Southgate Melbourne,Australia,Firmus
+Huawei Horinger,2028,2028-12-31,2028-02-17,438.8,140820.61647296615,13.3003702,Huawei Horinger,China,Huawei
+Meta Kuna,2028,2028-12-31,2026-06-01,198.0,173247.67205659422,5.758064,Meta Kuna,United States,Meta
+Amazon Ridgeland,2028,2028-12-31,2028-09-29,1008.0,788276.907529055,31.820879999999995,Amazon Ridgeland,United States,Amazon
+Oracle Batam,2028,2028-12-31,2026-05-06,94.0,84386.05356240526,2.727504,Oracle Batam,Indonesia,Oracle
+Envision Galaxy Ulanqab,2028,2028-12-31,2027-12-01,612.0,169868.62051541184,17.80454,Envision Galaxy Ulanqab,China,Unknown
+Google Kansas City East,2028,2028-12-31,2026-08-01,126.0,202627.5896917635,3.97761,Google Kansas City East,United States,Google
+STACK Infrastructure NVA02,2028,2028-12-31,2028-01-01,487.0,250631.63213744317,13.182935999999998,STACK Infrastructure NVA02,United States,Unknown
+Core42 Lake Mariner,2028,2028-12-31,2026-07-23,58.0,71753.4108135422,2.197156,Core42 Lake Mariner,United States,Core42
+Amazon Madison Mega Site,2028,2028-12-31,2028-03-15,819.0,514435.5445092117,25.873406000000003,Amazon Madison Mega Site,United States,Amazon
+Google Arcola,2028,2028-12-31,2026-06-16,93.0,108135.4219302678,2.916914,Google Arcola,United States,Google
+Meta Los Lunas,2028,2028-12-31,2028-01-01,273.0,869125.8211217787,8.258276,Meta Los Lunas,United States,Meta
+QTS Richmond 2,2028,2028-12-31,2026-05-14,252.0,182920.66700353715,6.818759999999999,QTS Richmond 2,United States,Unknown
+Start Campus Sines Data Campus,2028,2028-12-31,2027-09-30,280.0,540677.109651339,8.826506,Start Campus Sines Data Campus,Portugal,Nscale
+QTS Richmond 1,2028,2028-12-31,2026-02-13,333.0,242546.7407781708,9.015916,QTS Richmond 1,United States,Unknown
+Google Storey County,2028,2028-12-31,2027-06-30,389.0,540677.109651339,11.3646,Google Storey County,United States,Google
+Google Lancaster,2028,2028-12-31,2026-03-12,164.0,130368.8731682668,5.189834,Google Lancaster,United States,Google
+Google Lincoln,2028,2028-12-31,2027-10-01,339.0,672056.5942395149,10.720606,Google Lincoln,United States,Google
+Microsoft-Nebius New Jersey,2028,2028-12-31,2026-07-12,70.0,56846.89236988378,1.8941,Microsoft-Nebius New Jersey,United States,Nebius
+Microsoft SAT40,2028,2028-12-31,2026-02-04,106.0,64679.13087417888,2.84115,Microsoft SAT40,United States,Microsoft
+Alibaba Zhangbei,2028,2028-12-31,2026-01-03,203.0,31884.79029813037,6.402058,Alibaba Zhangbei,China,Alibaba
+Google Midlothian,2028,2028-12-31,2026-07-01,123.0,143580.85118746842,3.901846,Google Midlothian,United States,Google
+Meta-QTS Hillsboro 2,2028,2028-12-31,2026-04-17,243.0,123839.0,6.818759999999999,Meta-QTS Hillsboro 2,United States,Meta
+CoreWeave Dalton 1 & 2,2028,2028-12-31,2026-02-20,40.0,32238.504295098533,1.060696,CoreWeave Dalton 1 & 2,United States,CoreWeave
+Bridge Data Centres MY06,2028,2028-12-31,2026-09-13,315.0,221051.54118241536,9.205326,Bridge Data Centres MY06,Malaysia,ByteDance
+Meta Aiken,2028,2028-12-31,2026-11-05,168.0,147043.96159676605,4.8867780000000005,Meta Aiken,United States,Meta
+AWS Berwick,2028,2028-12-31,2027-08-01,212.0,145022.73875694795,6.402058,AWS Berwick,United States,Amazon
+Google Waltham Cross,2028,2028-12-31,2026-04-23,124.0,123799.898938858,3.333616,Google Waltham Cross,United Kingdom,Google
+OpenAI Stargate UAE,2028,2028-12-31,2028-01-01,1400.0,2021222.83981809,37.882,OpenAI Stargate UAE,United Arab Emirates,G42
+Google The Dalles,2028,2028-12-31,2026-04-29,185.0,175341.0813542193,5.8338280000000005,Google The Dalles,United States,Google
+Meta Eagle Mountain,2028,2028-12-31,2026-05-02,179.0,151354.21930267813,5.038306,Meta Eagle Mountain,United States,Meta
+Huawei Wuhu,2028,2028-12-31,2027-12-01,589.0,151419.40373926226,17.160546,Huawei Wuhu,China,Huawei
+Google Omaha,2028,2028-12-31,2028-07-23,474.0,904497.2208185951,14.96339,Google Omaha,United States,Google
+VNET Bayin Ulanqab,2028,2028-12-31,2027-09-01,798.0,388074.78524507326,26.5174,VNET Bayin Ulanqab,China,ByteDance
+Meta Rosemount,2028,2028-12-31,2026-06-19,241.0,215675.11520970188,6.742996,Meta Rosemount,United States,Meta
+Mistral Bruyères-le-Châtel,2028,2028-12-31,2026-07-04,44.0,34866.09398686205,1.174342,Mistral Bruyères-le-Châtel,France,Mistral AI
+AWS Berwick,2029,2029-12-31,2027-08-01,212.0,145022.73875694795,6.402058,AWS Berwick,United States,Amazon
+Meta Kuna,2029,2029-12-31,2026-06-01,198.0,173247.67205659422,5.758064,Meta Kuna,United States,Meta
+Google Fort Wayne,2029,2029-12-31,2028-06-23,1035.0,2940879.231935321,32.692166,Google Fort Wayne,United States,Google
+Meta Bowling Green,2029,2029-12-31,2028-01-01,570.0,855159.1712986357,15.986204,Meta Bowling Green,United States,Meta
+Microsoft SAT40,2029,2029-12-31,2026-02-04,106.0,64679.13087417888,2.84115,Microsoft SAT40,United States,Microsoft
+CoreWeave Marble NC,2029,2029-12-31,2026-05-06,91.0,78827.6907529055,2.46233,CoreWeave Marble NC,United States,CoreWeave
+Google Cedar Rapids,2029,2029-12-31,2027-05-23,314.0,670136.4325416877,9.887202,Google Cedar Rapids,United States,Google
+Huawei Horinger,2029,2029-12-31,2028-02-17,438.8,140820.61647296615,13.3003702,Huawei Horinger,China,Huawei
+Microsoft Fairwater Wisconsin,2029,2029-12-31,2028-05-13,2715.0,4527539.161192521,85.72696599999999,Microsoft Fairwater Wisconsin,United States,Microsoft
+DayOne Kempas,2029,2029-12-31,2026-10-01,590.3683296,480638.7064173825,15.974523615648,DayOne Kempas,Malaysia,Unknown
+Google The Dalles,2029,2029-12-31,2026-04-29,185.0,175341.0813542193,5.8338280000000005,Google The Dalles,United States,Google
+QTS Richmond 2,2029,2029-12-31,2026-05-14,252.0,182920.66700353715,6.818759999999999,QTS Richmond 2,United States,Unknown
+Meta Hyperion,2029,2029-12-31,2029-12-31,2786.0,5239919.151086408,78.18844800000001,Meta Hyperion,United States,Meta
+Core42 Lake Mariner,2029,2029-12-31,2026-07-23,58.0,71753.4108135422,2.197156,Core42 Lake Mariner,United States,Core42
+China Unicom Hohhot,2029,2029-12-31,2027-08-15,542.0,143803.18494188983,15.645266,China Unicom Hohhot,China,China Unicom
+QTS Richmond 3,2029,2029-12-31,2027-02-13,336.0,291056.08893380495,9.09168,QTS Richmond 3,United States,Unknown
+Meta Montgomery,2029,2029-12-31,2027-02-23,465.0,407486.10409297625,13.561756,Meta Montgomery,United States,Meta
+Meta Huntsville,2029,2029-12-31,2026-06-02,198.0,166760.9903991915,5.530772,Meta Huntsville,United States,Meta
+DayOne Nusajaya,2029,2029-12-31,2026-10-02,662.0,583836.7862556847,17.918186,DayOne Nusajaya,Malaysia,Unknown
+Meta Eagle Mountain,2029,2029-12-31,2026-05-02,179.0,151354.21930267813,5.038306,Meta Eagle Mountain,United States,Meta
+OpenAI Stargate Shackelford,2029,2029-12-31,2028-11-11,1960.0,4562910.560889338,53.0348,OpenAI Stargate Shackelford,United States,Oracle
+VNET Bayin Ulanqab,2029,2029-12-31,2027-09-01,798.0,388074.78524507326,26.5174,VNET Bayin Ulanqab,China,ByteDance
+QTS Eagle Mountain,2029,2029-12-31,2027-07-01,411.0,346968.16574027285,11.516128,QTS Eagle Mountain,United States,Meta
+OpenAI Stargate Abilene,2029,2029-12-31,2026-11-01,1154.0,1018696.3112683172,31.214768,OpenAI Stargate Abilene,United States,Oracle
+Google Waltham Cross,2029,2029-12-31,2026-04-23,124.0,123799.898938858,3.333616,Google Waltham Cross,United Kingdom,Google
+OpenAI Stargate Wisconsin,2029,2029-12-31,2028-12-31,1300.0,2627589.691763517,34.169564,OpenAI Stargate Wisconsin,United States,Oracle
+Meta Aiken,2029,2029-12-31,2026-11-05,168.0,147043.96159676605,4.8867780000000005,Meta Aiken,United States,Meta
+Meta-QTS Hillsboro 2,2029,2029-12-31,2026-04-17,243.0,123839.0,6.818759999999999,Meta-QTS Hillsboro 2,United States,Meta
+Google Midlothian,2029,2029-12-31,2026-07-01,123.0,143580.85118746842,3.901846,Google Midlothian,United States,Google
+QTS Cedar Rapids,2029,2029-12-31,2027-11-15,1587.0,2250548.600358449,42.920306,QTS Cedar Rapids,United States,Meta
+Colossus 2,2029,2029-12-31,2027-03-05,2395.0,2122283.9818089944,67.27843200000001,Colossus 2,United States,SpaceXAI
+Google Lancaster,2029,2029-12-31,2026-03-12,164.0,130368.8731682668,5.189834,Google Lancaster,United States,Google
+Google Storey County,2029,2029-12-31,2027-06-30,389.0,540677.109651339,11.3646,Google Storey County,United States,Google
+Meta Los Lunas,2029,2029-12-31,2028-01-01,273.0,869125.8211217787,8.258276,Meta Los Lunas,United States,Meta
+Google Arcola,2029,2029-12-31,2026-06-16,93.0,108135.4219302678,2.916914,Google Arcola,United States,Google
+Anthropic-Amazon New Carlisle,2029,2029-12-31,2028-03-17,2310.0,1746038.4032339563,72.92285,Anthropic-Amazon New Carlisle,United States,Amazon
+YTL Johor,2029,2029-12-31,2028-08-01,389.0,585421.9302678121,10.758488,YTL Johor,Malaysia,Unknown
+OpenAI Stargate New Mexico,2029,2029-12-31,2028-12-31,2450.0,5103587.670540676,66.2935,OpenAI Stargate New Mexico,United States,Oracle
+Meta Cheyenne,2029,2029-12-31,2027-02-15,249.0,235977.766548762,7.841574,Meta Cheyenne,United States,Meta
+Oracle Batam,2029,2029-12-31,2026-05-06,94.0,84386.05356240526,2.727504,Oracle Batam,Indonesia,Oracle
+CoreWeave Chester VA,2029,2029-12-31,2027-06-30,197.0,125821.1217786761,4.280666,CoreWeave Chester VA,United States,CoreWeave
+OpenAI Stargate Lordstown,2029,2029-12-31,2027-03-01,300.0,545730.1667508843,8.106748,OpenAI Stargate Lordstown,United States,Softbank
+Google Pryor (North),2029,2029-12-31,2026-09-06,442.0,636685.1945426983,13.940576,Google Pryor (North),United States,Google
+Amazon Ridgeland,2029,2029-12-31,2028-09-29,1008.0,788276.907529055,31.820879999999995,Amazon Ridgeland,United States,Amazon
+Meta Sarpy,2029,2029-12-31,2026-08-02,105.0,91965.63921172309,3.03056,Meta Sarpy,United States,Meta
+Microsoft Narvik Norway,2029,2029-12-31,2026-12-31,124.0,265285.4977261243,3.485144,Microsoft Narvik Norway,Norway,Nscale
+OpenAI Stargate Michigan,2029,2029-12-31,2028-12-31,1383.0,2880242.5467407783,37.427416,OpenAI Stargate Michigan,United States,Oracle
+CoreWeave Ellendale ND,2029,2029-12-31,2027-06-01,520.0,505305.7099545225,15.1528,CoreWeave Ellendale ND,United States,CoreWeave
+Coreweave Helios,2029,2029-12-31,2029-01-01,800.0,638207.072947418,20.001696000000003,Coreweave Helios,United States,CoreWeave
+OpenAI Stargate Milam,2029,2029-12-31,2028-12-31,1200.0,2496210.207175341,32.464873999999995,OpenAI Stargate Milam,United States,Softbank
+Meta Gallatin,2029,2029-12-31,2026-08-24,114.0,99545.22486104092,3.2957339999999995,Meta Gallatin,United States,Meta
+Meta Prometheus,2029,2029-12-31,2028-07-01,1328.0,1164336.5841334006,38.715404,Meta Prometheus,United States,Meta
+Microsoft Project Osmium,2029,2029-12-31,2026-06-16,228.0,155634.15866599293,7.19758,Microsoft Project Osmium,United States,Microsoft
+Google Papillion,2029,2029-12-31,2026-05-04,284.0,100555.83628094998,8.978034,Google Papillion,United States,Google
+Microsoft Fairwater Atlanta,2029,2029-12-31,2026-06-14,859.0,768768.7220818596,24.092952,Microsoft Fairwater Atlanta,United States,Microsoft
+Goodnight,2029,2029-12-31,2027-10-01,1294.1,2278928.7518948964,38.109292,Goodnight,United States,Google
+OpenAI Stargate UAE,2029,2029-12-31,2028-01-01,1400.0,2021222.83981809,37.882,OpenAI Stargate UAE,United Arab Emirates,G42
+Anthropic Abernathy,2029,2029-12-31,2026-12-31,240.0,234461.84941889843,6.3641760000000005,Anthropic Abernathy,United States,AI XPV Platform
+Google Kansas City East,2029,2029-12-31,2026-08-01,126.0,202627.5896917635,3.97761,Google Kansas City East,United States,Google
+Anthropic River Bend,2029,2029-12-31,2027-12-31,330.0,341586.6599292572,9.28109,Anthropic River Bend,United States,AI XPV Platform
+Amazon Madison Mega Site,2029,2029-12-31,2028-03-15,819.0,514435.5445092117,25.873406000000003,Amazon Madison Mega Site,United States,Amazon
+Stream Phoenix,2029,2029-12-31,2026-05-01,77.0,46134.4113188479,2.424448,Stream Phoenix,United States,Unknown
+Mistral Bruyères-le-Châtel,2029,2029-12-31,2026-07-04,44.0,34866.09398686205,1.174342,Mistral Bruyères-le-Châtel,France,Mistral AI
+CoreWeave Dalton 1 & 2,2029,2029-12-31,2026-02-20,40.0,32238.504295098533,1.060696,CoreWeave Dalton 1 & 2,United States,CoreWeave
+Crusoe Abilene Expansion,2029,2029-12-31,2027-11-11,941.0,1707933.299646286,25.456704,Crusoe Abilene Expansion,United States,Microsoft
+AWS New Albany,2029,2029-12-31,2027-07-01,405.0,351692.77412834764,12.804116,AWS New Albany,United States,Amazon
+CoreWeave Norway,2029,2029-12-31,2026-08-15,55.0,50773.11773623042,1.591044,CoreWeave Norway,Norway,CoreWeave
+Bridge Data Centres MY06,2029,2029-12-31,2026-09-13,315.0,221051.54118241536,9.205326,Bridge Data Centres MY06,Malaysia,ByteDance
+Colossus 1,2029,2029-12-31,2026-06-15,425.0,275795.85649317835,12.87988,Colossus 1,United States,SpaceXAI
+Nscale Keflavik,2029,2029-12-31,2026-12-31,13.28,11642.243557352198,0.38677522,Nscale Keflavik,Iceland,Nscale
+China Mobile Horinger,2029,2029-12-31,2029-07-01,980.7,283981.80899444164,28.563028,China Mobile Horinger,China,China Mobile
+Google Council Bluffs (East),2029,2029-12-31,2026-07-07,284.0,255684.6892369884,8.978034,Google Council Bluffs (East),United States,Google
+Meta Temple,2029,2029-12-31,2026-09-30,231.0,202472.98777125112,6.742996,Meta Temple,United States,Meta
+Anthropic Lake Mariner,2029,2029-12-31,2027-03-31,441.0,527084.3860535624,14.319396,Anthropic Lake Mariner,United States,AI XPV Platform
+Google Mesa,2029,2029-12-31,2026-08-15,237.0,289540.17180394137,6.932405999999999,Google Mesa,United States,Google
+CoreWeave Muskogee OK,2029,2029-12-31,2027-12-31,181.0,198079.8383021728,5.795946,CoreWeave Muskogee OK,United States,CoreWeave
+Google Bristow,2029,2029-12-31,2026-05-20,286.0,209860.5356240525,9.015916,Google Bristow,United States,Google
+Google New Albany,2029,2029-12-31,2026-05-18,400.0,323900.9600808489,12.614706,Google New Albany,United States,Google
+Nebius Mantsala,2029,2029-12-31,2027-12-31,196.0,226233.83274381,5.492889999999999,Nebius Mantsala,Finland,Nebius
+QTS Richmond 1,2029,2029-12-31,2026-02-13,333.0,242546.7407781708,9.015916,QTS Richmond 1,United States,Unknown
+Huawei Wuhu,2029,2029-12-31,2027-12-01,589.0,151419.40373926226,17.160546,Huawei Wuhu,China,Huawei
+STACK Infrastructure NVA02,2029,2029-12-31,2028-01-01,487.0,250631.63213744317,13.182935999999998,STACK Infrastructure NVA02,United States,Unknown
+CoreWeave Lancaster Greenfield site,2029,2029-12-31,2027-06-30,124.0,232945.93228903488,3.485144,CoreWeave Lancaster Greenfield site,United States,CoreWeave
+Start Campus Sines Data Campus,2029,2029-12-31,2027-09-30,280.0,540677.109651339,8.826506,Start Campus Sines Data Campus,Portugal,Nscale
+Meta Rosemount,2029,2029-12-31,2026-06-19,241.0,215675.11520970188,6.742996,Meta Rosemount,United States,Meta
+Google Lincoln,2029,2029-12-31,2027-10-01,339.0,672056.5942395149,10.720606,Google Lincoln,United States,Google
+Google Columbus,2029,2029-12-31,2027-07-01,464.0,576048.5093481556,14.622452,Google Columbus,United States,Google
+Anthropic Barber Lake,2029,2029-12-31,2027-04-30,300.0,288529.5603840323,7.841574,Anthropic Barber Lake,United States,Cipher Mining
+Google Red Oak,2029,2029-12-31,2026-12-01,185.0,279434.0576048509,5.8338280000000005,Google Red Oak,United States,Google
+Microsoft SAT14,2029,2029-12-31,2026-03-31,66.0,45174.33046993431,1.7804540000000002,Microsoft SAT14,United States,Microsoft
+Microsoft-Nebius New Jersey,2029,2029-12-31,2026-07-12,70.0,56846.89236988378,1.8941,Microsoft-Nebius New Jersey,United States,Nebius
+Alibaba Zhangbei,2029,2029-12-31,2026-01-03,203.0,31884.79029813037,6.402058,Alibaba Zhangbei,China,Alibaba
+xAI QTS Atlanta,2029,2029-12-31,2026-07-10,24.0,11470.43961596766,0.6564840742199999,xAI QTS Atlanta,United States,SpaceXAI
+EcoDataCenter 2,2029,2029-12-31,2028-06-30,67.0,138912.3294593229,1.818336,EcoDataCenter 2,Sweden,Mistral AI
+Microsoft Goodyear,2029,2029-12-31,2026-04-27,263.0,205154.1182415361,7.652164000000001,Microsoft Goodyear,United States,Microsoft
+Vantage TX1,2029,2029-12-31,2027-08-31,179.2,154623.54724608388,4.848896,Vantage TX1,United States,Unknown
+Meta Jeffersonville,2029,2029-12-31,2026-06-04,241.0,203132.89540171804,6.742996,Meta Jeffersonville,United States,Meta
+Google Omaha,2029,2029-12-31,2028-07-23,474.0,904497.2208185951,14.96339,Google Omaha,United States,Google
+Envision Galaxy Ulanqab,2029,2029-12-31,2027-12-01,612.0,169868.62051541184,17.80454,Envision Galaxy Ulanqab,China,Unknown
+CoreWeave Denton TX,2029,2029-12-31,2027-05-31,395.0,271854.4719555331,10.682724,CoreWeave Denton TX,United States,CoreWeave
+Southgate Melbourne,2029,2029-12-31,2026-08-09,57.0,46488.12531581607,1.553162,Southgate Melbourne,Australia,Firmus
+Google Arcola,2030,2030-12-31,2026-06-16,93.0,108135.4219302678,2.916914,Google Arcola,United States,Google
+Goodnight,2030,2030-12-31,2027-10-01,1294.1,2278928.7518948964,38.109292,Goodnight,United States,Google
+YTL Johor,2030,2030-12-31,2028-08-01,389.0,585421.9302678121,10.758488,YTL Johor,Malaysia,Unknown
+Colossus 1,2030,2030-12-31,2026-06-15,425.0,275795.85649317835,12.87988,Colossus 1,United States,SpaceXAI
+Anthropic Abernathy,2030,2030-12-31,2026-12-31,240.0,234461.84941889843,6.3641760000000005,Anthropic Abernathy,United States,AI XPV Platform
+Amazon Madison Mega Site,2030,2030-12-31,2028-03-15,819.0,514435.5445092117,25.873406000000003,Amazon Madison Mega Site,United States,Amazon
+Vantage TX1,2030,2030-12-31,2027-08-31,179.2,154623.54724608388,4.848896,Vantage TX1,United States,Unknown
+Google Papillion,2030,2030-12-31,2026-05-04,284.0,100555.83628094998,8.978034,Google Papillion,United States,Google
+Microsoft Project Osmium,2030,2030-12-31,2026-06-16,228.0,155634.15866599293,7.19758,Microsoft Project Osmium,United States,Microsoft
+Anthropic Barber Lake,2030,2030-12-31,2027-04-30,300.0,288529.5603840323,7.841574,Anthropic Barber Lake,United States,Cipher Mining
+Meta Prometheus,2030,2030-12-31,2028-07-01,1328.0,1164336.5841334006,38.715404,Meta Prometheus,United States,Meta
+Anthropic-Amazon New Carlisle,2030,2030-12-31,2028-03-17,2310.0,1746038.4032339563,72.92285,Anthropic-Amazon New Carlisle,United States,Amazon
+OpenAI Stargate New Mexico,2030,2030-12-31,2028-12-31,2450.0,5103587.670540676,66.2935,OpenAI Stargate New Mexico,United States,Oracle
+Meta Eagle Mountain,2030,2030-12-31,2026-05-02,179.0,151354.21930267813,5.038306,Meta Eagle Mountain,United States,Meta
+Meta Rosemount,2030,2030-12-31,2026-06-19,241.0,215675.11520970188,6.742996,Meta Rosemount,United States,Meta
+Start Campus Sines Data Campus,2030,2030-12-31,2027-09-30,280.0,540677.109651339,8.826506,Start Campus Sines Data Campus,Portugal,Nscale
+Meta Los Lunas,2030,2030-12-31,2028-01-01,273.0,869125.8211217787,8.258276,Meta Los Lunas,United States,Meta
+Google Storey County,2030,2030-12-31,2027-06-30,389.0,540677.109651339,11.3646,Google Storey County,United States,Google
+OpenAI Stargate UAE,2030,2030-12-31,2028-01-01,1400.0,2021222.83981809,37.882,OpenAI Stargate UAE,United Arab Emirates,G42
+Alibaba Zhangbei,2030,2030-12-31,2026-01-03,203.0,31884.79029813037,6.402058,Alibaba Zhangbei,China,Alibaba
+Google Lancaster,2030,2030-12-31,2026-03-12,164.0,130368.8731682668,5.189834,Google Lancaster,United States,Google
+xAI QTS Atlanta,2030,2030-12-31,2026-07-10,24.0,11470.43961596766,0.6564840742199999,xAI QTS Atlanta,United States,SpaceXAI
+QTS Cedar Rapids,2030,2030-12-31,2027-11-15,1587.0,2250548.600358449,42.920306,QTS Cedar Rapids,United States,Meta
+CoreWeave Denton TX,2030,2030-12-31,2027-05-31,395.0,271854.4719555331,10.682724,CoreWeave Denton TX,United States,CoreWeave
+Google Midlothian,2030,2030-12-31,2026-07-01,123.0,143580.85118746842,3.901846,Google Midlothian,United States,Google
+QTS Richmond 1,2030,2030-12-31,2026-02-13,333.0,242546.7407781708,9.015916,QTS Richmond 1,United States,Unknown
+China Mobile Horinger,2030,2030-12-31,2029-07-01,980.7,283981.80899444164,28.563028,China Mobile Horinger,China,China Mobile
+Colossus 2,2030,2030-12-31,2027-03-05,2395.0,2122283.9818089944,67.27843200000001,Colossus 2,United States,SpaceXAI
+Meta-QTS Hillsboro 2,2030,2030-12-31,2026-04-17,243.0,123839.0,6.818759999999999,Meta-QTS Hillsboro 2,United States,Meta
+Meta Aiken,2030,2030-12-31,2026-11-05,168.0,147043.96159676605,4.8867780000000005,Meta Aiken,United States,Meta
+OpenAI Stargate Wisconsin,2030,2030-12-31,2028-12-31,1300.0,2627589.691763517,34.169564,OpenAI Stargate Wisconsin,United States,Oracle
+Nscale Keflavik,2030,2030-12-31,2026-12-31,13.28,11642.243557352198,0.38677522,Nscale Keflavik,Iceland,Nscale
+Bridge Data Centres MY06,2030,2030-12-31,2026-09-13,315.0,221051.54118241536,9.205326,Bridge Data Centres MY06,Malaysia,ByteDance
+Google Waltham Cross,2030,2030-12-31,2026-04-23,124.0,123799.898938858,3.333616,Google Waltham Cross,United Kingdom,Google
+Google Council Bluffs (East),2030,2030-12-31,2026-07-07,284.0,255684.6892369884,8.978034,Google Council Bluffs (East),United States,Google
+OpenAI Stargate Abilene,2030,2030-12-31,2026-11-01,1154.0,1018696.3112683172,31.214768,OpenAI Stargate Abilene,United States,Oracle
+Mistral Bruyères-le-Châtel,2030,2030-12-31,2026-07-04,44.0,34866.09398686205,1.174342,Mistral Bruyères-le-Châtel,France,Mistral AI
+VNET Bayin Ulanqab,2030,2030-12-31,2027-09-01,798.0,388074.78524507326,26.5174,VNET Bayin Ulanqab,China,ByteDance
+OpenAI Stargate Shackelford,2030,2030-12-31,2028-11-11,1960.0,4562910.560889338,53.0348,OpenAI Stargate Shackelford,United States,Oracle
+CoreWeave Dalton 1 & 2,2030,2030-12-31,2026-02-20,40.0,32238.504295098533,1.060696,CoreWeave Dalton 1 & 2,United States,CoreWeave
+Google Bristow,2030,2030-12-31,2026-05-20,286.0,209860.5356240525,9.015916,Google Bristow,United States,Google
+OpenAI Stargate Michigan,2030,2030-12-31,2028-12-31,1383.0,2880242.5467407783,37.427416,OpenAI Stargate Michigan,United States,Oracle
+Microsoft SAT14,2030,2030-12-31,2026-03-31,66.0,45174.33046993431,1.7804540000000002,Microsoft SAT14,United States,Microsoft
+Huawei Horinger,2030,2030-12-31,2028-02-17,438.8,140820.61647296615,13.3003702,Huawei Horinger,China,Huawei
+Meta Hyperion,2030,2030-12-31,2029-12-31,2786.0,5239919.151086408,78.18844800000001,Meta Hyperion,United States,Meta
+Meta Temple,2030,2030-12-31,2026-09-30,231.0,202472.98777125112,6.742996,Meta Temple,United States,Meta
+Meta Montgomery,2030,2030-12-31,2027-02-23,465.0,407486.10409297625,13.561756,Meta Montgomery,United States,Meta
+CoreWeave Norway,2030,2030-12-31,2026-08-15,55.0,50773.11773623042,1.591044,CoreWeave Norway,Norway,CoreWeave
+DayOne Kempas,2030,2030-12-31,2026-10-01,590.3683296,480638.7064173825,15.974523615648,DayOne Kempas,Malaysia,Unknown
+Crusoe Abilene Expansion,2030,2030-12-31,2027-11-11,941.0,1707933.299646286,25.456704,Crusoe Abilene Expansion,United States,Microsoft
+CoreWeave Marble NC,2030,2030-12-31,2026-05-06,91.0,78827.6907529055,2.46233,CoreWeave Marble NC,United States,CoreWeave
+QTS Richmond 3,2030,2030-12-31,2027-02-13,336.0,291056.08893380495,9.09168,QTS Richmond 3,United States,Unknown
+Google New Albany,2030,2030-12-31,2026-05-18,400.0,323900.9600808489,12.614706,Google New Albany,United States,Google
+Meta Bowling Green,2030,2030-12-31,2028-01-01,570.0,855159.1712986357,15.986204,Meta Bowling Green,United States,Meta
+AWS New Albany,2030,2030-12-31,2027-07-01,405.0,351692.77412834764,12.804116,AWS New Albany,United States,Amazon
+CoreWeave Muskogee OK,2030,2030-12-31,2027-12-31,181.0,198079.8383021728,5.795946,CoreWeave Muskogee OK,United States,CoreWeave
+Huawei Wuhu,2030,2030-12-31,2027-12-01,589.0,151419.40373926226,17.160546,Huawei Wuhu,China,Huawei
+Google The Dalles,2030,2030-12-31,2026-04-29,185.0,175341.0813542193,5.8338280000000005,Google The Dalles,United States,Google
+Microsoft Fairwater Wisconsin,2030,2030-12-31,2028-05-13,2715.0,4527539.161192521,85.72696599999999,Microsoft Fairwater Wisconsin,United States,Microsoft
+Google Omaha,2030,2030-12-31,2028-07-23,474.0,904497.2208185951,14.96339,Google Omaha,United States,Google
+Microsoft-Nebius New Jersey,2030,2030-12-31,2026-07-12,70.0,56846.89236988378,1.8941,Microsoft-Nebius New Jersey,United States,Nebius
+Google Cedar Rapids,2030,2030-12-31,2027-05-23,314.0,670136.4325416877,9.887202,Google Cedar Rapids,United States,Google
+EcoDataCenter 2,2030,2030-12-31,2028-06-30,67.0,138912.3294593229,1.818336,EcoDataCenter 2,Sweden,Mistral AI
+China Unicom Hohhot,2030,2030-12-31,2027-08-15,542.0,143803.18494188983,15.645266,China Unicom Hohhot,China,China Unicom
+QTS Richmond 2,2030,2030-12-31,2026-05-14,252.0,182920.66700353715,6.818759999999999,QTS Richmond 2,United States,Unknown
+Google Columbus,2030,2030-12-31,2027-07-01,464.0,576048.5093481556,14.622452,Google Columbus,United States,Google
+STACK Infrastructure NVA02,2030,2030-12-31,2028-01-01,487.0,250631.63213744317,13.182935999999998,STACK Infrastructure NVA02,United States,Unknown
+Google Fort Wayne,2030,2030-12-31,2028-06-23,1035.0,2940879.231935321,32.692166,Google Fort Wayne,United States,Google
+Microsoft SAT40,2030,2030-12-31,2026-02-04,106.0,64679.13087417888,2.84115,Microsoft SAT40,United States,Microsoft
+Core42 Lake Mariner,2030,2030-12-31,2026-07-23,58.0,71753.4108135422,2.197156,Core42 Lake Mariner,United States,Core42
+OpenAI Stargate Milam,2030,2030-12-31,2028-12-31,1200.0,2496210.207175341,32.464873999999995,OpenAI Stargate Milam,United States,Softbank
+DayOne Nusajaya,2030,2030-12-31,2026-10-02,662.0,583836.7862556847,17.918186,DayOne Nusajaya,Malaysia,Unknown
+AWS Berwick,2030,2030-12-31,2027-08-01,212.0,145022.73875694795,6.402058,AWS Berwick,United States,Amazon
+Meta Gallatin,2030,2030-12-31,2026-08-24,114.0,99545.22486104092,3.2957339999999995,Meta Gallatin,United States,Meta
+Coreweave Helios,2030,2030-12-31,2029-01-01,800.0,638207.072947418,20.001696000000003,Coreweave Helios,United States,CoreWeave
+Google Red Oak,2030,2030-12-31,2026-12-01,185.0,279434.0576048509,5.8338280000000005,Google Red Oak,United States,Google
+CoreWeave Ellendale ND,2030,2030-12-31,2027-06-01,520.0,505305.7099545225,15.1528,CoreWeave Ellendale ND,United States,CoreWeave
+Stream Phoenix,2030,2030-12-31,2030-01-01,267.0,160181.91005558363,8.33404,Stream Phoenix,United States,Unknown
+Microsoft Fairwater Atlanta,2030,2030-12-31,2026-06-14,859.0,768768.7220818596,24.092952,Microsoft Fairwater Atlanta,United States,Microsoft
+Meta Huntsville,2030,2030-12-31,2026-06-02,198.0,166760.9903991915,5.530772,Meta Huntsville,United States,Meta
+Google Lincoln,2030,2030-12-31,2027-10-01,339.0,672056.5942395149,10.720606,Google Lincoln,United States,Google
+Anthropic River Bend,2030,2030-12-31,2027-12-31,330.0,341586.6599292572,9.28109,Anthropic River Bend,United States,AI XPV Platform
+Microsoft Goodyear,2030,2030-12-31,2026-04-27,263.0,205154.1182415361,7.652164000000001,Microsoft Goodyear,United States,Microsoft
+Google Mesa,2030,2030-12-31,2026-08-15,237.0,289540.17180394137,6.932405999999999,Google Mesa,United States,Google
+Meta Sarpy,2030,2030-12-31,2026-08-02,105.0,91965.63921172309,3.03056,Meta Sarpy,United States,Meta
+Meta Kuna,2030,2030-12-31,2026-06-01,198.0,173247.67205659422,5.758064,Meta Kuna,United States,Meta
+Amazon Ridgeland,2030,2030-12-31,2028-09-29,1008.0,788276.907529055,31.820879999999995,Amazon Ridgeland,United States,Amazon
+Google Pryor (North),2030,2030-12-31,2026-09-06,442.0,636685.1945426983,13.940576,Google Pryor (North),United States,Google
+OpenAI Stargate Lordstown,2030,2030-12-31,2027-03-01,300.0,545730.1667508843,8.106748,OpenAI Stargate Lordstown,United States,Softbank
+CoreWeave Chester VA,2030,2030-12-31,2027-06-30,197.0,125821.1217786761,4.280666,CoreWeave Chester VA,United States,CoreWeave
+CoreWeave Lancaster Greenfield site,2030,2030-12-31,2027-06-30,124.0,232945.93228903488,3.485144,CoreWeave Lancaster Greenfield site,United States,CoreWeave
+Meta Cheyenne,2030,2030-12-31,2027-02-15,249.0,235977.766548762,7.841574,Meta Cheyenne,United States,Meta
+Meta Jeffersonville,2030,2030-12-31,2026-06-04,241.0,203132.89540171804,6.742996,Meta Jeffersonville,United States,Meta
+Envision Galaxy Ulanqab,2030,2030-12-31,2027-12-01,612.0,169868.62051541184,17.80454,Envision Galaxy Ulanqab,China,Unknown
+Oracle Batam,2030,2030-12-31,2026-05-06,94.0,84386.05356240526,2.727504,Oracle Batam,Indonesia,Oracle
+Anthropic Lake Mariner,2030,2030-12-31,2027-03-31,441.0,527084.3860535624,14.319396,Anthropic Lake Mariner,United States,AI XPV Platform
+Microsoft Narvik Norway,2030,2030-12-31,2026-12-31,124.0,265285.4977261243,3.485144,Microsoft Narvik Norway,Norway,Nscale
+Google Kansas City East,2030,2030-12-31,2026-08-01,126.0,202627.5896917635,3.97761,Google Kansas City East,United States,Google
+Nebius Mantsala,2030,2030-12-31,2027-12-31,196.0,226233.83274381,5.492889999999999,Nebius Mantsala,Finland,Nebius
+Southgate Melbourne,2030,2030-12-31,2026-08-09,57.0,46488.12531581607,1.553162,Southgate Melbourne,Australia,Firmus
+QTS Eagle Mountain,2030,2030-12-31,2027-07-01,411.0,346968.16574027285,11.516128,QTS Eagle Mountain,United States,Meta

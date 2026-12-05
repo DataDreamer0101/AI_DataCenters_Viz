@@ -1,0 +1,54 @@
+import { getData } from "../lib/data";
+import Hero from "../components/Hero";
+import GrowthChart from "../components/GrowthChart";
+import ScatterSection from "../components/ScatterSection";
+import Leaderboard from "../components/Leaderboard";
+import DataCheck from "../components/DataCheck";
+
+const n = (v) => Math.round(v).toLocaleString("en-US");
+
+export default async function Home() {
+  const data = await getData();
+  const { meta, yearly, scatter, owners } = data;
+  const byCompute = [...owners.owners].sort((a, b) => b.h100e - a.h100e);
+  const byPower = [...owners.owners].sort((a, b) => b.power_mw - a.power_mw);
+  const byCount = [...owners.owners].sort((a, b) => b.n_centers - a.n_centers);
+  const topFiveShare = Math.round((byCompute.slice(0, 5).reduce((t, o) => t + o.h100e, 0) / owners.owners.reduce((t, o) => t + o.h100e, 0)) * 100);
+  return (
+    <main>
+      <Hero meta={meta} />
+
+      <section className="section" id="growth">
+        <h2>How fast is AI infrastructure growing?</h2>
+        <p className="muted">
+          Total power across the tracked sites rises from {n(meta.power_mw_2025)} MW at the end of 2025 to {n(meta.power_mw_2030)} MW
+          in the 2030 plans. Year-end values after {meta.projection_starts_after} come from announced projects, so the flattening after 2028
+          reflects what has been announced so far, not a forecast that growth stops.
+        </p>
+        <GrowthChart yearly={yearly} />
+      </section>
+
+      <section className="section" id="compute-power">
+        <h2>More compute means more power</h2>
+        <p className="muted">
+          Each dot is one active data center. Compute and power move together almost in a straight line, at roughly
+          {" "}{scatter.stats.mw_per_1k_h100e_slope.toFixed(1)} MW for every 1,000 H100-equivalent chips. Hover a dot for the site.
+        </p>
+        <ScatterSection scatter={scatter} />
+      </section>
+
+      <section className="section" id="owners">
+        <h2>Who owns the AI infrastructure?</h2>
+        <p className="muted">
+          {byCount[0].owner_clean === byCompute[0].owner_clean && byCompute[0].owner_clean === byPower[0].owner_clean
+            ? `${byCount[0].owner_clean} leads on all three measures, with ${byCount[0].n_centers} sites.`
+            : `${byCount[0].owner_clean} has the most sites (${byCount[0].n_centers}), ${byCompute[0].owner_clean} has the most compute and ${byPower[0].owner_clean} has the most power.`}
+          {" "}The five largest owners hold about {topFiveShare}% of all compute with a listed owner. Switch the metric to see how the ranking changes.
+        </p>
+        <Leaderboard owners={owners.owners} unknownSites={owners.unknown_owner_sites} />
+      </section>
+
+      <DataCheck data={data} />
+    </main>
+  );
+}
